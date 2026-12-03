@@ -146,6 +146,38 @@ def git_commit_push(repo: Path, message: str, *, dry: bool, files: list[str]) ->
     subprocess.run(["git", "push"], cwd=repo, check=True)
 
 
+def deploy_committed(repo: Path, *, dry: bool) -> None:
+    """Despliega lo COMMITEADO, no el árbol de trabajo.
+
+    Los sitios se construyen desde el directorio de trabajo, y ahí puede haber
+    trabajo a medias de otra sesión. Publicar eso sin querer es el accidente
+    caro: se construye en un worktree temporal en HEAD, con el `.env` copiado
+    para las credenciales, y se despliega desde allí.
+    """
+    if dry:
+        print(f"   [dry-run] ({repo.name}) desplegaría un worktree limpio de HEAD")
+        return
+    dirty = subprocess.run(["git", "status", "--porcelain"], cwd=repo,
+                           capture_output=True, text=True).stdout.strip()
+    if not dirty:
+        run(["make", "deploy"], repo, dry=False)
+        return
+    print(f"   ({repo.name}) árbol de trabajo con cambios: se despliega HEAD aparte")
+    worktree = Path(tempfile.mkdtemp(prefix=f"deploy-{repo.name}-"))
+    try:
+        subprocess.run(["git", "worktree", "add", "--detach", str(worktree), "HEAD"],
+                       cwd=repo, check=True,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        env_file = repo / ".env"
+        if env_file.exists():
+            shutil.copy2(env_file, worktree / ".env")
+        run(["make", "deploy"], worktree, dry=False)
+    finally:
+        subprocess.run(["git", "worktree", "remove", "--force", str(worktree)],
+                       cwd=repo, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        shutil.rmtree(worktree, ignore_errors=True)
+
+
 def ask(question: str, *, assume_yes: bool) -> bool:
     if assume_yes:
         return True
@@ -594,7 +626,7 @@ def main() -> int:
                 dry=args.dry_run,
                 files=["data/articles.yaml", "layouts/partials/articles.html"],
             )
-            run(["make", "deploy"], LAIA_WEB_REPO, dry=args.dry_run)
+            deploy_committed(LAIA_WEB_REPO, dry=args.dry_run)
 
         # 5 · Blog: commit de lo generado (public/ + frontmatter)
         print("→ Blog: commit de lo generado")
