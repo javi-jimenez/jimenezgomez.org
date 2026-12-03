@@ -79,7 +79,8 @@ endef
 .PHONY: help dep build html deploy ftp-deploy dev-container create-dev-container \
 	drone-run drone-exec serve gen-og gen-og-png install-hooks \
 	version version-bump changelog-new readme-check \
-	git-status git-commit push push-all pull tag push-tags release
+	git-status git-commit push push-all pull tag push-tags release \
+	publish-article
 
 help:
 	@echo "Available targets:"
@@ -93,6 +94,8 @@ help:
 	@echo "  drone-exec      alias de drone-run"
 	@echo "  serve           preview local de Hugo"
 	@echo "  gen-og / gen-og-png   genera imágenes OG y miniaturas"
+	@echo "  publish-article ART=<post>  publica un artículo en los cuatro sitios"
+	@echo "                  (Zenodo + DOI, blog, repo laia, web LAIA). YES=1 sin preguntar"
 	@echo
 	@echo "Versionado y git (lógica de makeit):"
 	@echo "  version         muestra la versión; con VERSION=x.y.z la establece"
@@ -241,6 +244,22 @@ gen-og:
 
 gen-og-png:
 	./tools/generate-og-thumbnails.sh
+
+# ------------------------------------------------------------
+# publish-article — publicar un artículo de una sola orden
+#
+#   make publish-article ART=2026-12-03-echoes-to-assimilation-shockwaves
+#   make publish-article ART=content/blog/<slug> YES=1
+#
+# Hace, en orden: acuña el DOI en Zenodo (si el post no lo tiene), escribe el
+# DOI en el frontmatter, construye y sube el blog, archiva el artículo en el
+# repo `laia` con su índice, y regenera y despliega la web de LAIA.
+# Los pasos son idempotentes: relanzarlo tras corregir un post no acuña un
+# segundo DOI ni duplica nada.
+# ------------------------------------------------------------
+publish-article:
+	@test -n "$(ART)" || { echo "Uso: make publish-article ART=<slug-o-carpeta> [YES=1]"; exit 1; }
+	@python3 tools/publish_article.py "$(ART)" $(if $(filter 1,$(YES)),--yes,)
 
 # ------------------------------------------------------------
 # install-hooks — activa los git hooks del repo

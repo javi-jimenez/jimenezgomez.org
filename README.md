@@ -31,6 +31,34 @@ El `.env` (no versionado) lleva `FTP_SERVER` / `FTP_USERNAME` / `FTP_PASSWORD`.
 El Makefile funciona igual en local, en Drone y en GitHub Actions: usa la
 herramienta si está en el entorno y, si no, la lanza en contenedor oficial.
 
+## Publicar un artículo
+
+Un artículo publicado no vive solo en este repositorio. Al publicarlo hay que
+acuñar su DOI, archivarlo en el repo `laia` y hacer que aparezca en
+`laia.brisecom.org`. Eso es una orden, no cinco:
+
+```bash
+make publish-article ART=2026-12-03-echoes-to-assimilation-shockwaves
+make publish-article ART=content/blog/<slug> YES=1   # sin preguntar
+```
+
+Lo que hace, en este orden:
+
+| Paso | Qué |
+|:--|:--|
+| 1 | Si el post no tiene `doi:`, genera el PDF y publica el depósito en Zenodo, y escribe el DOI en el frontmatter y un bloque «Cite this article». |
+| 2 | `make build` + `make ftp-deploy`: el blog sirve ya el DOI. |
+| 3 | Copia el artículo a `articles/` del repo `laia`, regenera su índice y hace commit + push. |
+| 4 | `make art-sync` en la web de LAIA: nueva tarjeta, commit, push y deploy. |
+| 5 | Commit de lo generado aquí (`content/blog` y `public/`). |
+
+Es idempotente: si el DOI ya está en el frontmatter **no** se acuña otro
+(publicar en Zenodo es irreversible), y si no hay cambios no se commitea nada.
+El script es [`tools/publish_article.py`](tools/publish_article.py); el Makefile
+solo lo llama. Rutas de los otros repos en `LAIA_REPO` y `LAIA_WEB_REPO` (por
+defecto, hermanos de este directorio).
+
+
 ## Versionado
 
 ```bash
