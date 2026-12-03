@@ -192,4 +192,8 @@ SPECS = {
         sub="The domain declares intent; the runtime supplies the plumbing.",
         opts={"n": 4, "hi": 1},
     ),
+    "2026-12-03-echoes-to-assimilation-shockwaves": dict(
+        motif="waves", palette="plum", eyebrow="Physics · Terminology",
+        sub="An echo passes through a medium; an impact dissolves into it.",
+    ),
 }

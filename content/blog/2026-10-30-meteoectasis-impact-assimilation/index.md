@@ -12,6 +12,7 @@ tags:
   - "impact physics"
   - "meteoectasis"
   - "terminology"
+  - "shockwaves"
   - "isotopes"
   - "laia"
 ---
@@ -175,3 +176,12 @@ disappears from the model before anyone notices it was load-bearing.
 
 The paper's contribution is a distinction, a window and a defeat condition. The
 physics was already there. What was missing was a word for the state.
+
+## Related
+
+A later note takes the same distinction out of planetary science and into
+acoustics: [From Echoes to Assimilation — the physics of shockwaves and the
+concept of meteoectasis](/blog/2026-12-03-echoes-to-assimilation-shockwaves/).
+A sonic boom reflected by a thermal inversion and an impactor melted into a magma
+ocean both begin with particles absorbing energy; only one of them ends with the
+particle no longer being itself.
