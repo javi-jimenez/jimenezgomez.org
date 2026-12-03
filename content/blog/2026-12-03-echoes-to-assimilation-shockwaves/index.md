@@ -5,6 +5,8 @@ draft: false
 description: "A sonic boom reflected by a thermal inversion and a planetary impact both start with particles absorbing energy. Only one of them ends with the particle losing its identity. A note on where the analogy holds, where it breaks, and where meteoectasis begins."
 image: "og-image-1200x630.png"
 og_image: "og-image-1200x630.png"
+doi: "10.5281/zenodo.24785208"
+zenodo_url: "https://zenodo.org/records/24785208/files/echoes-to-assimilation-shockwaves.pdf?download=1"
 categories:
   - "Research"
 tags:
@@ -30,7 +32,8 @@ tags:
 
   <br>
   <p style="font-size: 0.8em; color: #2d3748;">
-    3 December 2026
+    3 December 2026 · DOI
+    <a href="https://doi.org/10.5281/zenodo.24785208">10.5281/zenodo.24785208</a>
   </p>
 
 <br />
@@ -133,3 +136,14 @@ The physical case is the cleanest one I have found, because the two states are
 measurable and the vocabulary gap is visible. That is why it is worth naming here,
 in a laboratory whose actual subject is not planets but the discipline of telling
 two things apart before modelling them as one.
+
+## Cite this article
+
+> Jiménez Gómez, Francisco Javier. *From Echoes to Assimilation: The Physics of
+> Shockwaves and the Concept of Meteoectasis*. BRISECOM S.L., 3 December 2026.
+> DOI: [10.5281/zenodo.24785208](https://doi.org/10.5281/zenodo.24785208).
+> Blog article: <https://jimenezgomez.org/blog/2026-12-03-echoes-to-assimilation-shockwaves/>
+
+The DOI resolves to the [Zenodo record](https://zenodo.org/records/24785208),
+which holds the PDF and the Markdown source of this article, archived
+independently of this site.

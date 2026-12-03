@@ -1,0 +1,13 @@
+{{- /* Metadatos de citación para artículos con DOI registrado (Zenodo).
+       Google Scholar y los gestores de referencias leen estas etiquetas
+       Highwire; sin ellas el DOI existe pero el artículo no es descubrible. */ -}}
+{{- with .Params.doi -}}
+<meta name="citation_doi" content="{{ . }}">
+<meta name="citation_title" content="{{ $.Title }}">
+<meta name="citation_publication_date" content="{{ $.Date.Format "2006/01/02" }}">
+<meta name="citation_author" content="Jiménez Gómez, Francisco Javier">
+{{- with $.Params.zenodo_url }}
+<meta name="citation_pdf_url" content="{{ . }}">
+{{- end }}
+<meta name="citation_language" content="en">
+{{- end -}}
