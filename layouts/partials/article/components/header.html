@@ -1,0 +1,52 @@
+{{/*
+  Cabecera del artículo: imagen destacada + datos.
+
+  Sobrescribe la del tema (themes/stack) para dos cosas que el tema no hace y
+  que aquí sí importan:
+
+    imageAlt     → texto alternativo real de la imagen, no "Featured image of post".
+    imageCredit  → pie de imagen visible. Cuando la ilustración la genera una IA,
+                   decirlo no es opcional: es parte del documento.
+
+  Todo lo demás es el comportamiento del tema, sin tocar.
+*/}}
+{{- $page := . -}}
+<header class="article-header">
+    {{- $image := partialCached "helper/image" (dict "Context" . "Type" "article") .RelPermalink "article" -}}
+    {{ if $image.exists }}
+        <figure class="article-image">
+            <a href="{{ .RelPermalink }}">
+                {{ if $image.resource }}
+                    {{- $Permalink := $image.resource.RelPermalink -}}
+                    {{- $Width := $image.resource.Width -}}
+                    {{- $Height := $image.resource.Height -}}
+                    {{- $Srcset := "" -}}
+
+                    {{- if (default true .Page.Site.Params.imageProcessing.cover.enabled) -}}
+                        {{- $thumbnail := $image.resource.Resize "800x" -}}
+                        {{- $thumbnailRetina := $image.resource.Resize "1600x" -}}
+                        {{- $Srcset = printf "%s 800w, %s 1600w" $thumbnail.RelPermalink $thumbnailRetina.RelPermalink -}}
+                        {{- $Permalink = $thumbnail.RelPermalink -}}
+                        {{- $Width = $thumbnail.Width -}}
+                        {{- $Height = $thumbnail.Height -}}
+                    {{- end -}}
+
+                    <img src="{{ $Permalink }}"
+                        {{ with $Srcset }}srcset="{{ . }}"{{ end }}
+                        width="{{ $Width }}"
+                        height="{{ $Height }}"
+                        loading="lazy"
+                        alt="{{ $.Params.imageAlt | default (printf "Featured image of post %s" $.Title) }}" />
+                {{ else }}
+                    <img src="{{ $image.permalink }}" loading="lazy"
+                        alt="{{ $.Params.imageAlt | default (printf "Featured image of post %s" $.Title) }}" />
+                {{ end }}
+            </a>
+            {{ with .Params.imageCredit }}
+            <figcaption class="article-image-credit">{{ . | $page.RenderString (dict "display" "inline") }}</figcaption>
+            {{ end }}
+        </figure>
+    {{ end }}
+
+    {{ partialCached "article/components/details" . .RelPermalink }}
+</header>

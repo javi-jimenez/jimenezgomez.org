@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Anniversary on Francisco Javier Jiménez Gómez</title><link>https://jimenezgomez.org/tags/anniversary/</link><description>Recent content in Anniversary on Francisco Javier Jiménez Gómez</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>Francisco Javier Jiménez Gómez</copyright><lastBuildDate>Fri, 23 Oct 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://jimenezgomez.org/tags/anniversary/index.xml" rel="self" type="application/rss+xml"/><item><title>One Year of Brisecom: Twenty Papers, Four Websites, Zero Payroll</title><link>https://jimenezgomez.org/blog/2026-10-23-one-year-of-brisecom/</link><pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate><guid>https://jimenezgomez.org/blog/2026-10-23-one-year-of-brisecom/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-10-23-one-year-of-brisecom/one-year-brisecom.png" alt="Featured image of post One Year of Brisecom: Twenty Papers, Four Websites, Zero Payroll" /&gt;&lt;p&gt;BRISECOM S.L. turns one year old today.&lt;/p&gt;
+&lt;p&gt;I am writing this because of a question I have been asked all year, and which has an awkward answer: &lt;strong&gt;&amp;ldquo;what
+is it you actually do?&amp;rdquo;&lt;/strong&gt; The answer fit in one sentence from day one. What did not exist was anything to back
+it up. Now it does — so instead of describing it, I will show it, including the parts that do not flatter me.&lt;/p&gt;
+&lt;p&gt;This is not a celebration post with a growth chart. It is a year in review with the numbers left unrounded,
+because a rounded number is the first thing that gets contradicted.&lt;/p&gt;
+&lt;div class="video-wrap" data-video="year-one"&gt;
+&lt;video
+class="video-player"
+controls
+playsinline
+preload="none"
+poster="/blog/2026-10-23-one-year-of-brisecom/one-year-brisecom.png"
+src="https://brisecom.org/video.php?f=year-one"
+aria-label="One year of Brisecom — 3 minutes 19 seconds, with subtitles in English and Spanish"&gt;
+&lt;track kind="subtitles" src="https://jimenezgomez.org/blog/2026-10-23-one-year-of-brisecom/brisecom-year-one.en.vtt"
+srclang="en" label="English" default&gt;
+&lt;track kind="subtitles" src="https://jimenezgomez.org/blog/2026-10-23-one-year-of-brisecom/brisecom-year-one.es.vtt"
+srclang="es" label="Español"&gt;
+&lt;p&gt;Your browser cannot play this video.
+&lt;a href="https://brisecom.org/video.php?f=year-one"&gt;Download it instead (24 MB, MP4).&lt;/a&gt;&lt;/p&gt;
+&lt;/video&gt;
+&lt;/div&gt;
+&lt;style&gt;
+.video-wrap {
+margin: 2rem 0;
+border-radius: 10px;
+overflow: hidden;
+border: 1px solid #d9e6ef;
+background: #0a2e52;
+line-height: 0;
+}
+.video-player {
+display: block;
+width: 100%;
+height: auto;
+aspect-ratio: 16 / 9;
+background: #0a2e52;
+}
+&lt;/style&gt;
+&lt;hr&gt;
+&lt;h2 id="the-shape-of-year-one"&gt;The shape of year one
+&lt;/h2&gt;&lt;p&gt;One person, one limited company with €3,000 of share capital, no employees, no funding, and no office anyone
+could visit. Everything below was produced inside those constraints, and the constraints are part of the
+result: they are the reason the structure costs what it costs and the reason it has no debt, no burn and
+nothing to unwind if the next step does not work.&lt;/p&gt;
+&lt;p&gt;Three things were built in parallel, and they are the same project seen from three angles: the &lt;strong&gt;papers&lt;/strong&gt;
+(what we claim), the &lt;strong&gt;infrastructure&lt;/strong&gt; (that we can stand behind the claim), and the &lt;strong&gt;network&lt;/strong&gt; (who else
+can stand there with us).&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="1--twenty-whitepapers-published-openly"&gt;1 · Twenty whitepapers, published openly
+&lt;/h2&gt;&lt;p&gt;Twenty technical documents, under &lt;strong&gt;CC BY-NC-SA 4.0&lt;/strong&gt;, in the public
+&lt;a class="link" href="https://github.com/javi-jimenez/laia/tree/main/whitepapers" target="_blank" rel="noopener"
+&gt;LAIA repository&lt;/a&gt;. They are not opinion pieces.
+Each one carries an architecture, validation criteria, or build conditions — something that can be checked,
+argued with, and contradicted.&lt;/p&gt;
+&lt;p&gt;The subjects cluster around a single thesis, which is that &lt;strong&gt;explanation is not a feature you add to a
+system; it is a property of how the system is built.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Every title links straight to the document in the repository, so it can be read and cited without going through
+this page. If you prefer the plain file, swap &lt;code&gt;blob&lt;/code&gt; for &lt;code&gt;raw&lt;/code&gt; in the URL.&lt;/p&gt;
+&lt;p&gt;There is also a &lt;strong&gt;reading room&lt;/strong&gt;: &lt;a class="link" href="https://laia.brisecom.org/#whitepapers" target="_blank" rel="noopener"
+&gt;laia.brisecom.org&lt;/a&gt; lists all twenty
+with a one-line summary, a PDF and — for sixteen of them — a link to the readable version on this blog. The
+repository is where the documents live; that page is where they are indexed, and neither is a mirror of the
+other.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Document&lt;/th&gt;
+&lt;th style="text-align: left"&gt;What it argues&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/ethics-as-infrastructure-build-conditions.md" target="_blank" rel="noopener"
+&gt;Ethics as Infrastructure&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Ethics as the conditions a system must satisfy &lt;em&gt;when it is built&lt;/em&gt; — not a review applied at the end. And the layer of algorithmic management that the EU AI Act does not regulate&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/laia-operational-framework.md" target="_blank" rel="noopener"
+&gt;The LAIA Operational Framework&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Reference architecture, validation methodology and governance model&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/formal-methods-vs-machine-learning.md" target="_blank" rel="noopener"
+&gt;Formal Methods vs. Machine Learning&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Computational cost and &amp;ldquo;truth affinity&amp;rdquo; compared across two paradigms, and the hybrid systems that combine them&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/operational-algorithmic-ethics.md" target="_blank" rel="noopener"
+&gt;Operational Algorithmic Ethics&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;From principles to practice: participatory audit, radical transparency, continuous evaluation&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/governance-autonomous-systems-accountability.md" target="_blank" rel="noopener"
+&gt;Governance of Autonomous Systems&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;An accountability framework for when an AI system fails — roles, technical audit, transparency in production&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/acs-assistant-context-standard.md" target="_blank" rel="noopener"
+&gt;ACS — Assistant Context Standard&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Separating user-defined facts (axioms) from machine reasoning (inferences), so an assistant has persistent, &lt;em&gt;auditable&lt;/em&gt; memory instead of starting every conversation as if yesterday never happened&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/ai-collapse-systemic-risks.md" target="_blank" rel="noopener"
+&gt;AI Collapse&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Model collapse, synthetic-data saturation and scaling limits — and what mitigation actually looks like&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/hybrid-intelligence-forensic-audit.md" target="_blank" rel="noopener"
+&gt;Hybrid Intelligence in Forensic Audit&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;A real case: human discernment and formal verification applied to the same problem, with radical transparency as the method rather than the slogan&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/command-control-information-sovereignty.md" target="_blank" rel="noopener"
+&gt;Command &amp;amp; Control as Information Sovereignty&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Reclaiming the C2 acronym from hardware procurement and reading it as a question of who controls the information&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/collaborative-operational-framework-neptuno-network.md" target="_blank" rel="noopener"
+&gt;Collaborative Operational Framework (Neptuno Network)&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Three separated architectural entities, human-in-the-loop workflows, three-layer IP protection&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/ethical-ai-ballistic-validation.md" target="_blank" rel="noopener"
+&gt;Ethical AI in High-Stakes Engineering&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Mathematical validation of ballistic systems under human oversight and explicit ethical constraints&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/universal-dns-distributed-systems.md" target="_blank" rel="noopener"
+&gt;Universal DNS&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Service discovery from planetary to galactic scale: CRDTs, decentralised protocols&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/unified-world-architecture-mmorpg.md" target="_blank" rel="noopener"
+&gt;Unified World Architecture for Legacy MMORPG Ecosystems&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Revitalising old games: dynamic scaling, modern loops, bifurcated monetisation&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/brisecom-year-zero-subsistence-threshold.md" target="_blank" rel="noopener"
+&gt;Year Zero&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;What a company with large ambitions actually costs to keep alive — deliberately the only document in the repository that argues about money&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/clean-software-clean-work-dependency.md" target="_blank" rel="noopener"
+&gt;Clean Software, Clean Work&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Unnecessary dependency as a single problem in two layers, because publishing it as two papers would have manufactured a distinction that is not there&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/neptuno-trident-three-layers-resilience.md" target="_blank" rel="noopener"
+&gt;The Trident: Three Layers of Resilience&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Passive defence, active defence and projection — and the claim that the ordering between them is one-directional: projection requires immunisation, immunisation requires governance&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/defence-cheaper-than-attack-cost-accounting.md" target="_blank" rel="noopener"
+&gt;Defence Is Cheaper Than Attack&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;A five-component cost accounting of offensive against defensive posture, the single parameter the result depends on, and the conditions under which it would be wrong&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/arteries-of-the-earth-chokepoints.md" target="_blank" rel="noopener"
+&gt;Arteries of the Earth&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Trade concentrates in narrow corridors; the efficient level of concentration is above the safe level; and using a chokepoint as an instrument destroys it as one&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/lux-equation-measurable-return.md" target="_blank" rel="noopener"
+&gt;The Lux Equation&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;The measurable half of the argument, with six references verified against Crossref — and the explicit statement that arithmetic cannot reach the other half&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/contract-first-interface-agnostic-design.md" target="_blank" rel="noopener"
+&gt;Contract-First, Interface-Agnostic Design&lt;/a&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;The operation, not the interface, is the unit of software architecture — and the test of whether it is, is how much thought a new interface requires&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Not all twenty are equally useful to the same reader, and I am not going to pretend they are. But they share
+one property that matters more than quality: &lt;strong&gt;every one of them can be read, disputed and cited without
+asking me for permission.&lt;/strong&gt; That is the entire point of publishing them.&lt;/p&gt;
+&lt;p&gt;One thing needs saying about that table, because it is the kind of gap this article is written against.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;It links now.&lt;/strong&gt; The first version of this post named thirteen documents and made none of them reachable —
+thirteen claims and no way to check one. Every title above goes to its file, and I checked that all of them
+resolve. A list of papers that cannot be opened is a decoration.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;And the count was wrong, so I am correcting it instead of explaining it away.&lt;/strong&gt; The title used to say
+thirteen. That number was never right: the repository held more than thirteen on the day it was published,
+because the figure had been taken earlier and never re-taken. It is twenty now, the table lists twenty, and
+the title says twenty. What I am not going to do is keep a number in a title and defend it in a footnote —
+&lt;strong&gt;the rule from here is the boring one: the number in the title is the number of files in the repository, and
+if they ever diverge, the repository wins.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The same works from the other end: fourteen of the eighteen posts on this blog now carry a line at the foot
+pointing at the paper that carries their method. The post is the readable entry point; the paper is the
+reference. Neither is a substitute for the other, and until today the connection only existed in my head.&lt;/p&gt;
+&lt;h3 id="the-other-list-eighteen-posts"&gt;The other list: eighteen posts
+&lt;/h3&gt;&lt;p&gt;Papers are the formal output. They are not the whole output, and the title of this post would be misleading if
+it suggested otherwise. &lt;strong&gt;Eighteen articles have been published on this blog&lt;/strong&gt; — more than the papers, and less
+quotable, which is exactly why they need listing rather than being left to a menu.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Date&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Post&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2024-11-10&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2024-11-10-gobernanza-sistemas-autonomos/" &gt;Governance of autonomous systems: A framework for accountability&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2024-11-15&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2024-11-15-etica-algoritmica-sesgo/" &gt;Algorithmic ethics: beyond bias&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2025-12-18&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2025-12-18-colapso-ia/" &gt;AI Collapse: degradation, limits and systemic risks&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2025-12-18&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2025-12-18-usa-ue-ia-inversion-talento/" &gt;US vs EU: paying talent vs a €1B fund for AI&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-03-01&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-03-01-c2-vs-cc/" &gt;From the perversion of conflict to the sovereignty of order: C2 vs. DC&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-03-19&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-03-19-resolucion-senor-x/" &gt;Resolution of the &amp;lsquo;Mr. X&amp;rsquo; case: hybrid intelligence and forensic audit&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-04-15&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-04-15-validacion-marco-operativo-laia/" &gt;Validation of the LAIA operational framework&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-04-20&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-04-20-brisecom-investigacion-desarrollo-cnae-72-10/" &gt;Brisecom SL: research and development (CNAE 72.10)&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-05-03&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-05-03-ecuacion-de-la-lux-activo-rentable/" &gt;The Lux Equation: why God is the most profitable asset in the world&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-08-05&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-08-05-enterprise-architecture-advisory-services/" &gt;Two new enterprise architecture advisory services&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-08-10&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-08-10-ark-of-the-covenant-torpedo/" &gt;The Ark of the Covenant: the torpedo that pierces the impenetrable&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-08-18&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/" &gt;Strategic modernization for legacy MMORPG ecosystems&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-10-01&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-10-01-clean-software/" &gt;Clean Software: beyond free and open source&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-10-01&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-10-01-clean-worker/" &gt;Clean Worker: beyond employment and professional dependency&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-10-02&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-10-02-presenting-neptuno-framework/" &gt;Presenting NEPTUNO: the trident of technological sovereignty&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-10-23&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-10-23-arteries-of-the-earth/" &gt;Arteries of the Earth: why blocking a trade route costs the blocker more&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-10-23&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;a class="link" href="https://jimenezgomez.org/blog/2026-10-23-defence-is-cheaper-than-attack/" &gt;Defence is cheaper than attack: what the cost accounting actually says&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;2026-10-23&lt;/td&gt;
+&lt;td style="text-align: left"&gt;This post&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Two things in that list need saying rather than being left for someone to notice.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The first two predate the company.&lt;/strong&gt; They are dated November 2024, nearly a year before incorporation, and
+they were written before there was anything to incorporate. Keeping them in the count is more honest than
+starting the count at the incorporation date and claiming a cleaner figure: &lt;strong&gt;the work began before the legal
+form did&lt;/strong&gt;, and pretending otherwise would be exactly the kind of rounding this post argues against.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The other sixteen are all from year one&lt;/strong&gt;, spread across nine months rather than clustered at the end.
+A publishing record with a gap and then a burst is a record of intent; this one is a record of habit, which is
+the only kind that survives a bad month.&lt;/p&gt;
+&lt;p&gt;Eighteen posts and twenty papers is not twice the output of either. It is the same ideas at two levels of
+rigour, which is why fourteen of them are now cross-linked: &lt;strong&gt;the post for the reader, the paper for the
+citation.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="2--infrastructure-that-belongs-to-the-company"&gt;2 · Infrastructure that belongs to the company
+&lt;/h2&gt;&lt;p&gt;Four websites, none bought as a template, none hosted behind an agency:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;brisecom.org&lt;/strong&gt; — the company.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;laia.brisecom.org&lt;/strong&gt; — the project, rebuilt around one hard and simple idea: &lt;strong&gt;axioms are given,
+inferences are proven.&lt;/strong&gt; Six axioms; every conclusion carries its derivation; nothing that cannot be derived
+is emitted.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;neptuno.brisecom.org&lt;/strong&gt; — the collaboration framework.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;jimenezgomez.org&lt;/strong&gt; — personal.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Behind them: own cluster, own version control, own storage, own private network. Mail, repositories,
+deployments and backups, all in house.&lt;/p&gt;
+&lt;p&gt;That is not distrust for its own sake. &lt;strong&gt;&amp;ldquo;Sovereignty&amp;rdquo; without control of the infrastructure is a marketing
+word.&lt;/strong&gt; A company that publishes on data governance while renting every layer of its own stack is making a
+claim it cannot audit — and the first person who should be able to audit it is the one making it.&lt;/p&gt;
+&lt;p&gt;The same logic applied to the boring part, before it became urgent:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;A whitepaper list that cannot silently drift.&lt;/strong&gt; The research page is generated from the repository. A
+scheduled check fails the build if the website and the source disagree; publishing is blocked on
+synchronisation, not on memory. It was already out of sync once — 13 documents in the repo, 12 on the site —
+and the mechanism is the fix, not the correction.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Candidate data that is actually deleted when deleted.&lt;/strong&gt; Encrypted, outside any repository, one file per
+person, with a deletion procedure that removes the backups too — because a backup is also processing. This
+costs an afternoon and no money. What it actually costs is deciding to do it &lt;em&gt;before&lt;/em&gt; the first candidate
+arrives.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;None of this is in the papers. All of it is what makes the papers mean anything.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="3--neptuno-a-network-with-one-rule-that-is-not-a-contract"&gt;3 · NEPTUNO: a network with one rule that is not a contract
+&lt;/h2&gt;&lt;p&gt;The NEPTUNO Network started from a decision that runs against the habit of the sector:
+&lt;strong&gt;no coercive NDA.&lt;/strong&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;Editor&amp;rsquo;s note (November 2026): the NEPTUNO Network has since been retired. Without the role of an administrative umbrella there was no network to hold, only a list of contacts. The text is kept as written, as a record of the first year.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Instead: an honor agreement built on two things that can genuinely be required — &lt;strong&gt;radical transparency and
+intellectual rigour&lt;/strong&gt; — and one boundary stated plainly: &lt;strong&gt;your intellectual property stays yours.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The structure absorbs the weight that kills independent work: contracts, liability, compliance. Talent keeps
+authorship, name and judgement. Three ways in — &lt;strong&gt;independent technical expert&lt;/strong&gt;, &lt;strong&gt;institutional leader or
+public auditor&lt;/strong&gt;, and &lt;strong&gt;enterprise or institution&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;There is a reason this is being built now rather than later. A single applicant with a budget and no
+headcount can hold a programme together; what it cannot do is be six specialists at once. The network is not
+an org chart. It is the answer to &amp;ldquo;who else can sign their name to a deliverable&amp;rdquo;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="4--the-numbers-unrounded"&gt;4 · The numbers, unrounded
+&lt;/h2&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;&lt;/th&gt;
+&lt;th style="text-align: left"&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Share capital&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;€3,000&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Fixed annual cost&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;≈€1,124&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Employees&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;zero&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Public funding received&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;zero&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Registrations&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;PIC 866059651 · EU Expert ID EX2025D1323771 · UNGM 1198769 · EU Transparency Register REG 6002677103007-57&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Those €1,124 are &lt;strong&gt;two lines and no others&lt;/strong&gt;: a virtual office at &lt;strong&gt;€43.69/month&lt;/strong&gt; (mailing and fiscal
+address) and an accounting firm at &lt;strong&gt;€50/month&lt;/strong&gt; (bookkeeping, quarterly tax, annual filings). That is the
+whole recurring cost of the company.&lt;/p&gt;
+&lt;p&gt;And the other half, because without it the figure misleads: &lt;strong&gt;€1,124 is what the company costs, not what the
+year cost.&lt;/strong&gt; AI credits, domains and infrastructure were paid personally, outside the company&amp;rsquo;s books. The
+company has two invoices; &lt;strong&gt;the work and the means were mine.&lt;/strong&gt; That makes the structure very cheap, and it
+also means year one rests on &lt;strong&gt;one person, not on a balance sheet&lt;/strong&gt; — which is a strength for resilience and a
+weakness for continuity, and both are true at once.&lt;/p&gt;
+&lt;p&gt;There is a third thing that is &lt;em&gt;not&lt;/em&gt; there, as a consequence rather than an oversight: &lt;strong&gt;no liability
+insurance.&lt;/strong&gt; There is none because &lt;strong&gt;there is no payroll&lt;/strong&gt; — with no employment relationship, the risk that
+insurance covers does not exist. It gets taken out the day the first employment contract exists, not before.
+Paying a premium against a risk you do not carry is exactly the kind of cost that sinks a company this size.&lt;/p&gt;
+&lt;p&gt;On those numbers, &lt;strong&gt;most companies do not reach year one.&lt;/strong&gt; That is not a complaint; it is the datum that
+contextualises everything above. Twenty technical papers and four websites on €1,124 of fixed cost means
+&lt;strong&gt;almost everything here is labour, not budget.&lt;/strong&gt; It also means the least comfortable sentence in this post:
+&lt;strong&gt;there is not a single euro of public funding.&lt;/strong&gt; Zero. That is not a year-one failure — it is the normal
+state of year one, and saying it is the only way year two can be measured against anything.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="5--what-happens-next-and-it-is-in-five-days"&gt;5 · What happens next, and it is in five days
+&lt;/h2&gt;&lt;p&gt;On &lt;strong&gt;28 October&lt;/strong&gt; a &lt;strong&gt;EIC Pathfinder&lt;/strong&gt; call closes. The proposal goes in as a &lt;strong&gt;single applicant&lt;/strong&gt;: a 48-month
+programme, six work families, with security and assurance as two of the six — and one of those exists solely
+to design the examination &lt;strong&gt;before&lt;/strong&gt; the system exists, and to publish the verdict &lt;strong&gt;even when it is
+negative&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;One detail worth explaining, because it is the part people assume is theatre and is not: a proposal that
+promises its own independent examiner, on a benchmark it has never seen, with a protocol frozen in advance, is
+committing to be &lt;strong&gt;falsifiable on someone else&amp;rsquo;s terms.&lt;/strong&gt; That is a harder commitment than a promise of
+results. It is also the only kind of commitment that means anything in this field.&lt;/p&gt;
+&lt;p&gt;In parallel, &lt;strong&gt;sixteen institutions had been contacted as of the date of this post&lt;/strong&gt;, and the open call for the
+missing profiles had been published. Not asking for a favour: &lt;strong&gt;offering a package with a budget, authorship
+and technical authority over it.&lt;/strong&gt; If an institution does not read its inbox, that is their problem and a large
+one. If it answers, there is a project.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;The date is there because a count of letters sent is a snapshot, not a property. It was sixteen on the day
+this was written and it will be a different number soon; what should not change is that the number can be
+checked and that the sentence says when.&lt;/em&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="6--what-is-not-an-achievement-and-still-counts"&gt;6 · What is not an achievement, and still counts
+&lt;/h2&gt;&lt;p&gt;A year is not measured only by what was published. Also by what was decided &lt;strong&gt;not&lt;/strong&gt; to do:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;No smoke was sold.&lt;/strong&gt; Not one claim of results that cannot be verified.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No traction was invented.&lt;/strong&gt; Zero clients is not &amp;ldquo;early traction&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No money was raised to start.&lt;/strong&gt; Slower, and worse business in the short term. Also the reason what exists
+holds up.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No deadline was met by lowering the standard.&lt;/strong&gt; The papers that were published are finished. The ones
+that were not finished were not published.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="closing"&gt;Closing
+&lt;/h2&gt;&lt;p&gt;A year is nothing, and it is exactly the time needed to find out whether an idea holds or comes apart.&lt;/p&gt;
+&lt;p&gt;This one held. Not because it is good, but because &lt;strong&gt;it is written down&lt;/strong&gt;: twenty documents, four sites, a
+network with published rules, infrastructure that works, and a compliance procedure that was in place before
+anyone asked for it.&lt;/p&gt;
+&lt;p&gt;Year two starts tomorrow with one question outstanding: &lt;strong&gt;whether anyone answers.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;If you work in research, audit, compliance, security or AI governance — and a work package, an adversarial
+review of a document, or a collaboration under NEPTUNO is useful to you — the whole body of work is open, so
+you can decide before you talk to me.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;You can reach me at &lt;a class="link" href="mailto:info@brisecom.org" &gt;info@brisecom.org&lt;/a&gt;&lt;/strong&gt; or through the
+&lt;a class="link" href="https://jimenezgomez.org/contact/" &gt;contact form&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;em&gt;The twenty documents are at &lt;a class="link" href="https://github.com/javi-jimenez/laia/tree/main/whitepapers" target="_blank" rel="noopener"
+&gt;github.com/javi-jimenez/laia&lt;/a&gt;.
+The research index is at &lt;a class="link" href="https://laia.brisecom.org" target="_blank" rel="noopener"
+&gt;laia.brisecom.org&lt;/a&gt;. Corrections are welcome, with a name
+attached.&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>

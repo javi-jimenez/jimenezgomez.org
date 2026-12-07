@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-labelledby="title desc">
+  <title id="title">NEPTUNO Framework — The Trident of Technological Sovereignty</title>
+  <desc id="desc">A trident diagram: three prongs (Passive Defense, Active Defense, Operational Projection) converge into a single junction where the LAIA sovereign AI engine processes them.</desc>
+
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="laiaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="handleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1e3a5f" flood-opacity="0.25"/>
+    </filter>
+    <style>
+      .prong-title { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 15px; }
+      .prong-sub { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 10.5px; letter-spacing: 0.6px; }
+      .prong-item { font-family: 'Inter', system-ui, sans-serif; font-weight: 500; font-size: 10.5px; fill: #334155; }
+      .junction-title { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 16px; fill: #ffffff; }
+      .junction-sub { font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 10px; fill: #dcfce7; }
+      .axis-label { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 12px; fill: #1e3a5f; letter-spacing: 1px; }
+      .footer-note { font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 10px; fill: #64748b; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="900" height="620" fill="#fffdfa"/>
+
+  <!-- Title -->
+  <text x="450" y="42" text-anchor="middle" class="axis-label" style="font-size:19px;">NEPTUNO™ — THE TRIDENT OF SOVEREIGNTY</text>
+  <text x="450" y="64" text-anchor="middle" class="footer-note" style="font-size:11.5px;">Three defensive and operational layers converging into a single sovereign intelligence</text>
+
+  <!-- ===================== PRONG 1: PASSIVE DEFENSE (left) ===================== -->
+  <g filter="url(#softShadow)">
+    <rect x="60" y="110" width="240" height="150" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="2"/>
+    <rect x="60" y="110" width="240" height="6" rx="3" fill="#0284c7"/>
+  </g>
+  <text x="80" y="145" class="prong-title" fill="#1e3a5f">1. Passive Defense</text>
+  <text x="80" y="165" class="prong-sub" fill="#b45309">REGULATORY SHIELD &amp; COMPLIANCE</text>
+  <text x="80" y="192" class="prong-item">▪ EU AI Act, ENS, NIS2, GDPR</text>
+  <text x="80" y="210" class="prong-item">▪ B2B tender compliance dossier</text>
+  <text x="80" y="228" class="prong-item">▪ Data &amp; privacy risk audit</text>
+  <text x="80" y="246" class="prong-item">▪ Digital resilience certification</text>
+
+  <!-- ===================== PRONG 2: ACTIVE DEFENSE (center) ===================== -->
+  <g filter="url(#softShadow)">
+    <rect x="330" y="80" width="240" height="150" rx="10" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+    <rect x="330" y="80" width="240" height="6" rx="3" fill="#0d9488"/>
+  </g>
+  <text x="350" y="115" class="prong-title" fill="#1e3a5f">2. Active Defense</text>
+  <text x="350" y="135" class="prong-sub" fill="#0f766e">TECHNICAL IMMUNIZATION &amp; SECOPS</text>
+  <text x="350" y="162" class="prong-item">▪ Asynchronous code analysis</text>
+  <text x="350" y="180" class="prong-item">▪ Dependency control (SBOM)</text>
+  <text x="350" y="198" class="prong-item">▪ CI/CD &amp; Cloud hardening</text>
+  <text x="350" y="216" class="prong-item">▪ ERP, IoT &amp; SCADA bastioning</text>
+
+  <!-- ===================== PRONG 3: OPERATIONAL PROJECTION (right) ===================== -->
+  <g filter="url(#softShadow)">
+    <rect x="600" y="110" width="240" height="150" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+    <rect x="600" y="110" width="240" height="6" rx="3" fill="#d97706"/>
+  </g>
+  <text x="620" y="145" class="prong-title" fill="#1e3a5f">3. Operational Projection</text>
+  <text x="620" y="165" class="prong-sub" fill="#b45309">INTELLIGENT RESOLUTION (AI)</text>
+  <text x="620" y="192" class="prong-item">▪ Fleet, route &amp; logistics optimization</text>
+  <text x="620" y="210" class="prong-item">▪ Regulatory-labor mediation</text>
+  <text x="620" y="228" class="prong-item">▪ Administrative bottleneck resolution</text>
+  <text x="620" y="246" class="prong-item">▪ Executive decision engineering</text>
+
+  <!-- ===================== CONVERGING PRONGS ===================== -->
+  <!-- Left prong shaft -->
+  <path d="M 180 260 L 180 300 Q 180 340 240 360 L 400 420" fill="none" stroke="#0284c7" stroke-width="9" stroke-linecap="round"/>
+  <!-- Center prong shaft -->
+  <path d="M 450 230 L 450 420" fill="none" stroke="#0d9488" stroke-width="9" stroke-linecap="round"/>
+  <!-- Right prong shaft -->
+  <path d="M 720 260 L 720 300 Q 720 340 660 360 L 500 420" fill="none" stroke="#d97706" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Prong tips (arrowheads pointing down toward the junction) -->
+  <polygon points="180,300 172,285 188,285" fill="#0284c7"/>
+  <polygon points="720,300 712,285 728,285" fill="#d97706"/>
+
+  <!-- ===================== LAIA JUNCTION ===================== -->
+  <g filter="url(#softShadow)">
+    <circle cx="450" cy="450" r="62" fill="url(#laiaGrad)" stroke="#14532d" stroke-width="3"/>
+  </g>
+  <text x="450" y="440" text-anchor="middle" class="junction-title">LAIA™</text>
+  <text x="450" y="460" text-anchor="middle" class="junction-sub">SOVEREIGN AI</text>
+  <text x="450" y="476" text-anchor="middle" class="junction-sub">ENGINE</text>
+
+  <!-- Inflow arrows into LAIA -->
+  <path d="M 400 424 L 424 440" fill="none" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 500 424 L 476 440" fill="none" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 450 512 L 450 440" fill="none" stroke="#0d9488" stroke-width="0"/>
+
+  <!-- ===================== TRIDENT HANDLE ===================== -->
+  <path d="M 450 512 L 450 585" fill="none" stroke="url(#handleGrad)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 450 585 L 450 598" fill="none" stroke="#78350f" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Label on handle -->
+  <text x="470" y="560" class="axis-label" style="font-size:11px;">NEPTUNO™</text>
+
+  <!-- ===================== SIDE ANNOTATIONS ===================== -->
+  <!-- Left annotation -->
+  <text x="60" y="360" class="prong-sub" fill="#0284c7">DEFENSE</text>
+  <text x="60" y="378" class="prong-item" style="font-size:9.5px;">Protect &amp; comply</text>
+
+  <!-- Right annotation -->
+  <text x="760" y="360" class="prong-sub" fill="#b45309">PROJECTION</text>
+  <text x="700" y="378" class="prong-item" style="font-size:9.5px;">Resolve &amp; optimize</text>
+
+  <!-- ===================== FOOTER ===================== -->
+  <line x1="60" y1="612" x2="840" y2="612" stroke="#fde68a" stroke-width="1.5"/>
+  <text x="450" y="605" text-anchor="middle" class="footer-note">NEPTUNO™ shields and governs the company's main channel — the three layers are processed and unified by LAIA™</text>
+</svg>

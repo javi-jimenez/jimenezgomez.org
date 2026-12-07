@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Desperdicio Alimentario on Francisco Javier Jiménez Gómez</title><link>https://jimenezgomez.org/tags/desperdicio-alimentario/</link><description>Recent content in Desperdicio Alimentario on Francisco Javier Jiménez Gómez</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>Francisco Javier Jiménez Gómez</copyright><lastBuildDate>Fri, 27 Nov 2026 09:50:00 +0100</lastBuildDate><atom:link href="https://jimenezgomez.org/tags/desperdicio-alimentario/index.xml" rel="self" type="application/rss+xml"/><item><title>La comida que no se pierde: reparto sin plataforma, sin comisión y sin algoritmo</title><link>https://jimenezgomez.org/blog/2026-11-27-ceres-campo-a-la-mesa/</link><pubDate>Fri, 27 Nov 2026 09:50:00 +0100</pubDate><guid>https://jimenezgomez.org/blog/2026-11-27-ceres-campo-a-la-mesa/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-11-27-ceres-campo-a-la-mesa/ceres-hero.png" alt="Featured image of post La comida que no se pierde: reparto sin plataforma, sin comisión y sin algoritmo" /&gt;&lt;p&gt;Hay un hueco que todo el mundo ve y casi nadie ha sabido cobrar.&lt;/p&gt;
+&lt;p&gt;Cada semana sale del campo producto que no entra en el canal comercial: el calibre
+que no encaja, el excedente de una buena temporada, la parte que el distribuidor no
+quiere esa semana. En paralelo, hay puestos de trabajo y barrios donde la comida
+fresca llega mal, cara o no llega. Y hay gente joven que quiere trabajo propio y no
+un turno asignado por una aplicación que además le pone una nota.&lt;/p&gt;
+&lt;p&gt;La respuesta que se ha dado a ese hueco es siempre la misma: una plataforma de
+reparto. Nosotros publicamos hoy la contraria.&lt;/p&gt;
+&lt;h2 id="el-modelo-en-una-frase"&gt;El modelo, en una frase
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;El producto que se iba a perder, llevado en patinete, bici o a pie por gente joven
+que trabaja por su cuenta, hasta puestos de trabajo y barrios a los que el reparto
+comercial no llega. Sin plataforma, sin comisión, sin reparto asignado.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Se llama &lt;strong&gt;CERES&lt;/strong&gt;. El whitepaper completo —con el modelo económico, el encaje legal
+y el diseño del piloto— se publica en la serie de LAIA, en inglés, porque la serie
+es en inglés; este artículo es la versión para quien tiene que decidir si entra.&lt;/p&gt;
+&lt;h2 id="las-dos-preguntas-que-deciden-si-esto-funciona"&gt;Las dos preguntas que deciden si esto funciona
+&lt;/h2&gt;&lt;p&gt;No son retóricas. Si no se contestan, el proyecto es una buena intención.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Primera: si nadie cobra comisión, ¿quién paga el trabajo?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Hoy, entre lo que cobra el agricultor y lo que paga el comprador hay un margen de
+intermediación. Ese margen no desaparece: en una plataforma se lo queda la
+plataforma. Aquí se queda en la ruta — en quien la hace.&lt;/p&gt;
+&lt;p&gt;Y el modelo se sostiene o no se sostiene con una desigualdad muy simple:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-fallback" data-lang="fallback"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;nº de entregas × kilos por entrega × fracción del margen
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; &amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;kilómetros × coste por kilómetro + horas × lo que la persona quiere ganar
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;De ahí salen tres consecuencias, y son todo el diseño:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;El volumen por entrega importa más que el precio.&lt;/strong&gt; Por eso el objetivo son
+&lt;strong&gt;puestos de trabajo&lt;/strong&gt; —una cocina, un comedor, una oficina con nevera—, donde se
+habla de decenas de kilos y no de una bolsa.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;La distancia es el enemigo y se mide.&lt;/strong&gt; El modelo es urbano-periurbano por
+construcción. València y l&amp;rsquo;Horta son exactamente esa geografía.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lo que gana el repartidor es un resto, y hay que decirlo como tal.&lt;/strong&gt; Si la
+persona absorbe la volatilidad, el esquema se cae la primera semana mala.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Segunda: si nadie reparte el trabajo, ¿quién coordina?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Porque «que se organicen ellos» no es un mecanismo, es una frase. Lo que proponemos
+tiene tres piezas y ninguna es una aplicación que manda:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Pieza&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Qué es&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;El tablón&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;una lista compartida: qué hay hoy en el campo, qué ruta tiene cada quien, qué se ha comprometido a recoger. Puede ser una pizarra, una hoja o un grupo de mensajes&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;La ruta propia&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;cada ruta pertenece a una persona, de forma permanente, y se puede vender o heredar dentro de la cooperativa. La propiedad sustituye a la asignación&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;La regla del común&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;dos límites que fija la asamblea y no se negocian entrega a entrega: &lt;strong&gt;precio mínimo al agricultor&lt;/strong&gt; y &lt;strong&gt;techo de radio&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Y el modo de fallo, dicho claro: &lt;strong&gt;un tablón que empieza a decir a la gente dónde ir
+es un repartidor con otro nombre&lt;/strong&gt;, y entonces vuelve el problema legal del que
+huíamos. La prueba es mecánica: &lt;em&gt;si alguien puede rechazar una entrega sin coste
+alguno, es un tablón; si rechazar cuesta algo, es un empleador.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id="el-detalle-que-hunde-proyectos-como-este-la-forma-legal"&gt;El detalle que hunde proyectos como este: la forma legal
+&lt;/h2&gt;&lt;p&gt;La pregunta no es «plataforma o no plataforma». Es &lt;strong&gt;quién tiene el poder de dar
+órdenes&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;En España, un repartidor autónomo que recibe instrucciones, horario fijo y
+penalizaciones puede ser reclasificado como asalariado — la doctrina del &lt;em&gt;falso
+autónomo&lt;/em&gt;. Ese riesgo lo asume quien dirige, y en una plataforma se traslada
+sistemáticamente a quien reparte.&lt;/p&gt;
+&lt;p&gt;Por eso la forma recomendada es una &lt;strong&gt;cooperativa de trabajo asociado&lt;/strong&gt;, con la
+opción de autónomo con cartera propia para quien quiera una sola ruta. No es una
+preferencia ideológica: es que en una cooperativa el repartidor &lt;strong&gt;es&lt;/strong&gt; el dueño, así
+que no puede ser dirigido por una aplicación que no es socio y no vota.&lt;/p&gt;
+&lt;p&gt;Con la comida encima vienen tres obligaciones que no dependen de la forma legal:
+registro como operador alimentario antes de la primera entrega, las normas de
+higiene del Reglamento (CE) 852/2004 con trazabilidad un paso atrás y uno adelante, y
+transporte compatible con el producto.&lt;/p&gt;
+&lt;h2 id="lo-que-no-llevamos-y-se-dice-antes-de-que-lo-pregunten"&gt;Lo que no llevamos, y se dice antes de que lo pregunten
+&lt;/h2&gt;&lt;p&gt;Una bici con una caja no es un camión frigorífico. Así que el catálogo se define por
+lo que el transporte a temperatura ambiente &lt;strong&gt;sí&lt;/strong&gt; aguanta:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Producto&lt;/th&gt;
+&lt;th style="text-align: left"&gt;A ambiente, ruta corta&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Patata, cebolla, cítricos, calabaza&lt;/td&gt;
+&lt;td style="text-align: left"&gt;✅ núcleo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Fruta y verdura robusta, mismo día, a la sombra&lt;/td&gt;
+&lt;td style="text-align: left"&gt;✅ núcleo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Hoja verde en verano&lt;/td&gt;
+&lt;td style="text-align: left"&gt;❌ salvo caja isotérmica con hielo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Lácteos, carne, pescado, comida preparada&lt;/td&gt;
+&lt;td style="text-align: left"&gt;❌ fuera de alcance&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Cualquier cosa que exija registro de temperatura&lt;/td&gt;
+&lt;td style="text-align: left"&gt;❌ fuera de alcance&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Ampliar el catálogo para ganar un cliente es cómo se invita a un incidente
+alimentario.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="los-jóvenes-y-por-qué-no-es-una-línea-de-marketing"&gt;Los jóvenes, y por qué no es una línea de marketing
+&lt;/h2&gt;&lt;p&gt;El capital necesario es casi cero: una bici de segunda mano, una caja y un seguro.
+No hay licencia, ni local, ni flota. La habilidad se aprende en una semana. Y la
+ruta es un territorio que una persona puede &lt;em&gt;tener&lt;/em&gt; — que es exactamente lo que no
+ofrece un puesto de entrada en un almacén.&lt;/p&gt;
+&lt;p&gt;Además, la cooperativa es una escuela de gobierno: los socios jóvenes votan el precio
+mínimo y el radio. Eso es práctica cívica con factura detrás.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Y el contraargumento, que también va escrito:&lt;/strong&gt; repartir es físicamente duro, te
+come la lluvia y el tráfico, y es fácil romantizarlo desde una oficina. Este esquema
+no reclama dignidad por asociación. Reclama tres cosas concretas: el ingreso es
+transparente, la ruta es tuya y tienes voto. Si eso basta o no, lo dirá el piloto.&lt;/p&gt;
+&lt;h2 id="lo-que-este-diseño-no-puede-hacer"&gt;Lo que este diseño no puede hacer
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;No arregla los precios agrícolas.&lt;/strong&gt; Captura una fracción de un margen que ya
+existe; no crea demanda.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No escala más allá de un anillo denso.&lt;/strong&gt; A 40 km el coste del reparto se come el
+margen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No elimina la cadena de frío&lt;/strong&gt;, solo reduce el catálogo a lo que la evita.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No elimina la tentación de convertirse en plataforma.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No tiene todavía ni un número medido.&lt;/strong&gt; Todo lo anterior son fórmulas esperando
+un piloto.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="el-piloto"&gt;El piloto
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;València y l&amp;rsquo;Horta&lt;/strong&gt;, 15 km de radio, entrega a puestos de trabajo y a barrios
+fuera del último kilómetro comercial. Tres productores, cinco rutas, dos entregas por
+ruta y día, objetivo de 25 kg por entrega. Una cooperativa de trabajo asociado con
+cinco socios fundadores, cada uno con su ruta. Doce semanas, de las cuales las dos
+primeras son papeleo legal y cadena de frío, sin repartir nada.&lt;/p&gt;
+&lt;p&gt;Cinco hipótesis fijadas &lt;strong&gt;antes&lt;/strong&gt; de empezar, para que luego no se puedan elegir las
+que salieron bien. La que hay que vigilar es la tercera:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;H3: ningún socio rechaza una entrega por miedo a una penalización&lt;/strong&gt; — es decir,
+el tablón es un tablón.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Si esa falla, el resto da igual: habremos construido otra cosa con otro nombre.&lt;/p&gt;
+&lt;h2 id="leerlo-entero"&gt;Leerlo entero
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Whitepaper (en inglés, PDF y Markdown):&lt;/strong&gt; &lt;a class="link" href="https://laia.brisecom.org/whitepapers/ceres-local-food-logistics/" target="_blank" rel="noopener"
+&gt;https://laia.brisecom.org/whitepapers/ceres-local-food-logistics/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DOI (concepto, siempre la última versión):&lt;/strong&gt; &lt;a class="link" href="https://doi.org/10.5281/zenodo.24583102" target="_blank" rel="noopener"
+&gt;https://doi.org/10.5281/zenodo.24583102&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Serie completa LAIA:&lt;/strong&gt; &lt;a class="link" href="https://laia.brisecom.org/whitepapers/" target="_blank" rel="noopener"
+&gt;https://laia.brisecom.org/whitepapers/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Si eres productor en l&amp;rsquo;Horta, tienes una ruta que quieres montar, o formas parte de
+una cooperativa que ya existe y esto le encaja: escríbenos. Si crees que la
+aritmética no se sostiene, también — es la parte que más nos interesa que alguien
+intente romper.&lt;/p&gt;</description></item></channel></rss>

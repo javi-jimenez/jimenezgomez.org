@@ -1,0 +1,337 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04000f"/>
+      <stop offset="50%" stop-color="#06001a"/>
+      <stop offset="100%" stop-color="#000510"/>
+    </linearGradient>
+    <!-- Projectile surface gradient (top to bottom) -->
+    <linearGradient id="proj-body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#e8c84a"/>
+      <stop offset="25%"  stop-color="#f9e87a"/>
+      <stop offset="55%"  stop-color="#c8880e"/>
+      <stop offset="100%" stop-color="#7a4e00"/>
+    </linearGradient>
+    <!-- Projectile nose gradient -->
+    <linearGradient id="proj-nose" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#d4a020"/>
+      <stop offset="40%"  stop-color="#f0c850"/>
+      <stop offset="100%" stop-color="#6b3d00"/>
+    </linearGradient>
+    <!-- Projectile tail gradient -->
+    <linearGradient id="proj-tail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#9a7020"/>
+      <stop offset="50%"  stop-color="#c89040"/>
+      <stop offset="100%" stop-color="#4a2a00"/>
+    </linearGradient>
+    <!-- Energy aura gradient (blue-purple) -->
+    <radialGradient id="aura-glow" cx="45%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#8b3fff" stop-opacity="0.7"/>
+      <stop offset="35%"  stop-color="#4a00cc" stop-opacity="0.4"/>
+      <stop offset="70%"  stop-color="#2200aa" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0d0030" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Outer fire ring -->
+    <radialGradient id="fire-outer" cx="50%" cy="50%" r="50%">
+      <stop offset="60%"  stop-color="#cc2200" stop-opacity="0"/>
+      <stop offset="80%"  stop-color="#ff4400" stop-opacity="0.5"/>
+      <stop offset="90%"  stop-color="#ff7700" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ffaa00" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Molten armor glow -->
+    <radialGradient id="molten" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="20%"  stop-color="#ffee88" stop-opacity="1"/>
+      <stop offset="50%"  stop-color="#ff8800" stop-opacity="0.9"/>
+      <stop offset="75%"  stop-color="#cc3300" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#660000" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Armor plate gradient -->
+    <linearGradient id="armor" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#1a1f2e"/>
+      <stop offset="30%"  stop-color="#22273a"/>
+      <stop offset="70%"  stop-color="#1a1f2e"/>
+      <stop offset="100%" stop-color="#0e1018"/>
+    </linearGradient>
+    <!-- Armor edge highlight -->
+    <linearGradient id="armor-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#3a4060" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#1a1f2e" stop-opacity="1"/>
+    </linearGradient>
+    <!-- Glow filter (soft) -->
+    <filter id="soft-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Glow filter (tight) -->
+    <filter id="tight-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Glow filter (fire) -->
+    <filter id="fire-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Blur-only filter for aura -->
+    <filter id="blur-aura" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <!-- Blur for sparks -->
+    <filter id="spark-blur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <!-- Molten glow filter -->
+    <filter id="molten-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- ── BACKGROUND ── -->
+  <rect width="800" height="450" fill="url(#bg)"/>
+
+  <!-- Subtle star field -->
+  <g opacity="0.55">
+    <circle cx="32"  cy="28"  r="1.2" fill="#ccd0ff"/>
+    <circle cx="110" cy="60"  r="0.8" fill="#ffffff"/>
+    <circle cx="195" cy="18"  r="1.0" fill="#aabbff"/>
+    <circle cx="270" cy="42"  r="0.7" fill="#ffffff"/>
+    <circle cx="55"  cy="130" r="0.9" fill="#ccd0ff"/>
+    <circle cx="145" cy="385" r="1.1" fill="#ffffff"/>
+    <circle cx="70"  cy="310" r="0.7" fill="#aabbff"/>
+    <circle cx="30"  cy="400" r="0.9" fill="#ffffff"/>
+    <circle cx="750" cy="22"  r="1.0" fill="#ccd0ff"/>
+    <circle cx="785" cy="80"  r="0.8" fill="#ffffff"/>
+    <circle cx="720" cy="400" r="1.2" fill="#aabbff"/>
+    <circle cx="760" cy="340" r="0.7" fill="#ffffff"/>
+    <circle cx="680" cy="30"  r="0.9" fill="#ffffff"/>
+    <circle cx="42"  cy="220" r="0.6" fill="#aabbff"/>
+    <circle cx="90"  cy="175" r="1.0" fill="#ffffff"/>
+  </g>
+
+  <!-- ── ENERGY AURA (background layer, blurred) ── -->
+  <!-- Main purple-blue aura elongated around projectile path -->
+  <ellipse cx="370" cy="225" rx="280" ry="95" fill="#6600ff" opacity="0.18" filter="url(#blur-aura)"/>
+  <ellipse cx="350" cy="225" rx="200" ry="65" fill="#4400cc" opacity="0.25" filter="url(#blur-aura)"/>
+  <!-- Tighter bright core aura -->
+  <ellipse cx="360" cy="225" rx="160" ry="42" fill="#8844ff" opacity="0.35" filter="url(#blur-aura)"/>
+
+  <!-- ── ENERGY WAKE / TRAIL ── -->
+  <!-- Long energy trail behind projectile (left side) -->
+  <path d="M 10 225 C 60 218, 100 220, 150 223" stroke="#5522cc" stroke-width="30" stroke-opacity="0.28" fill="none" filter="url(#blur-aura)" stroke-linecap="round"/>
+  <path d="M 10 225 C 60 220, 100 222, 150 223" stroke="#7733ff" stroke-width="14" stroke-opacity="0.45" fill="none" filter="url(#soft-glow)" stroke-linecap="round"/>
+  <path d="M 10 225 C 70 222, 110 223, 155 224" stroke="#aa77ff" stroke-width="5"  stroke-opacity="0.55" fill="none" stroke-linecap="round"/>
+  <!-- Thin bright center thread -->
+  <path d="M 10 225 C 80 224, 120 224, 158 225" stroke="#ddbbff" stroke-width="1.5" stroke-opacity="0.6"  fill="none" stroke-linecap="round"/>
+
+  <!-- ── ARMOR PLATE ── -->
+  <!-- Shadow under armor -->
+  <rect x="598" y="84" width="175" height="282" rx="4" fill="#000000" opacity="0.5"/>
+  <!-- Main armor body -->
+  <rect x="592" y="80" width="172" height="278" rx="3" fill="url(#armor)"/>
+  <!-- Armor left-face highlight (the face the projectile hits) -->
+  <rect x="592" y="80" width="8"   height="278" rx="2" fill="url(#armor-edge)"/>
+  <!-- Armor horizontal laminate lines -->
+  <g stroke="#10121e" stroke-width="1" opacity="0.6">
+    <line x1="600" y1="115" x2="764" y2="115"/>
+    <line x1="600" y1="150" x2="764" y2="150"/>
+    <line x1="600" y1="185" x2="764" y2="185"/>
+    <line x1="600" y1="220" x2="764" y2="220"/>
+    <line x1="600" y1="255" x2="764" y2="255"/>
+    <line x1="600" y1="290" x2="764" y2="290"/>
+    <line x1="600" y1="325" x2="764" y2="325"/>
+  </g>
+  <!-- Armor subtle vertical bolts/rivets -->
+  <g fill="#2a2f40" stroke="#404466" stroke-width="0.5">
+    <circle cx="620" cy="95"  r="3.5"/>
+    <circle cx="650" cy="95"  r="3.5"/>
+    <circle cx="680" cy="95"  r="3.5"/>
+    <circle cx="710" cy="95"  r="3.5"/>
+    <circle cx="740" cy="95"  r="3.5"/>
+    <circle cx="620" cy="345" r="3.5"/>
+    <circle cx="650" cy="345" r="3.5"/>
+    <circle cx="680" cy="345" r="3.5"/>
+    <circle cx="710" cy="345" r="3.5"/>
+    <circle cx="740" cy="345" r="3.5"/>
+  </g>
+  <!-- Armor right outer border -->
+  <rect x="756" y="80" width="8" height="278" rx="2" fill="#0e1018"/>
+
+  <!-- Armor cracks radiating from impact point -->
+  <g stroke="#7a3300" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M 600 225 L 572 195" stroke-width="2.2"/>
+    <path d="M 600 225 L 575 178" stroke-width="1.5"/>
+    <path d="M 600 225 L 600 175" stroke-width="1.8"/>
+    <path d="M 600 225 L 620 168" stroke-width="1.4"/>
+    <path d="M 600 225 L 638 180" stroke-width="1.6"/>
+    <path d="M 600 225 L 572 255" stroke-width="2.2"/>
+    <path d="M 600 225 L 575 272" stroke-width="1.5"/>
+    <path d="M 600 225 L 600 275" stroke-width="1.8"/>
+    <path d="M 600 225 L 622 282" stroke-width="1.4"/>
+    <path d="M 600 225 L 645 268" stroke-width="1.6"/>
+    <!-- Secondary hairline cracks -->
+    <path d="M 582 200 L 565 190 L 560 178" stroke-width="0.9" opacity="0.6"/>
+    <path d="M 610 175 L 615 158" stroke-width="0.8" opacity="0.6"/>
+    <path d="M 582 250 L 565 260 L 562 273" stroke-width="0.9" opacity="0.6"/>
+    <path d="M 612 278 L 617 294" stroke-width="0.8" opacity="0.6"/>
+  </g>
+
+  <!-- Molten glowing cavity in armor (deep glow) -->
+  <ellipse cx="608" cy="225" rx="58" ry="48" fill="url(#molten)" filter="url(#molten-glow)" opacity="0.9"/>
+  <!-- Bright core of molten cavity -->
+  <ellipse cx="602" cy="225" rx="28" ry="22" fill="#ffffff" opacity="0.9" filter="url(#tight-glow)"/>
+  <ellipse cx="600" cy="225" rx="18" ry="14" fill="#fff8d0" opacity="1"/>
+
+  <!-- Molten metal drips flowing down from crater -->
+  <g stroke-linecap="round" fill="none">
+    <path d="M 596 248 Q 592 262 595 278 Q 597 290 593 300" stroke="#ff6600" stroke-width="3" opacity="0.8"/>
+    <path d="M 608 252 Q 606 265 608 280" stroke="#ff8800" stroke-width="2.5" opacity="0.7"/>
+    <path d="M 619 246 Q 622 260 619 272 Q 617 282 620 292" stroke="#ff5500" stroke-width="2" opacity="0.6"/>
+    <!-- Drip end drops -->
+    <circle cx="594" cy="302" r="3.5" fill="#cc4400" opacity="0.7"/>
+    <circle cx="608" cy="281" r="2.8" fill="#dd5500" opacity="0.65"/>
+    <circle cx="620" cy="293" r="2.5" fill="#cc4400" opacity="0.6"/>
+  </g>
+
+  <!-- Molten splash upward -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 596 202 Q 592 190 596 175 Q 598 164 594 153" stroke="#ff6600" stroke-width="2.5" opacity="0.7"/>
+    <path d="M 608 198 Q 607 185 610 170" stroke="#ff7700" stroke-width="2" opacity="0.6"/>
+    <circle cx="595" cy="151" r="3" fill="#dd4400" opacity="0.65"/>
+    <circle cx="610" cy="169" r="2.5" fill="#cc5500" opacity="0.6"/>
+  </g>
+
+  <!-- ── FIRE RING ── -->
+  <!-- Outermost fire halo (blurred) -->
+  <circle cx="360" cy="225" r="118" fill="none" stroke="#cc2200" stroke-width="22" stroke-opacity="0.28" filter="url(#fire-glow)"/>
+  <!-- Mid fire ring -->
+  <circle cx="360" cy="225" r="108" fill="none" stroke="#ff5500" stroke-width="18" stroke-opacity="0.40" filter="url(#soft-glow)"/>
+  <!-- Bright fire ring core -->
+  <circle cx="360" cy="225" r="98"  fill="none" stroke="#ff8800" stroke-width="12" stroke-opacity="0.60" filter="url(#tight-glow)"/>
+  <!-- Inner bright ring -->
+  <circle cx="360" cy="225" r="88"  fill="none" stroke="#ffcc44" stroke-width="7"  stroke-opacity="0.75"/>
+  <!-- Innermost white-hot edge -->
+  <circle cx="360" cy="225" r="80"  fill="none" stroke="#ffe880" stroke-width="3"  stroke-opacity="0.55"/>
+
+  <!-- Flame tongues on the fire ring (organic shape) -->
+  <!-- Top flame -->
+  <path d="M 355 107 C 348 90, 370 75, 362 58 C 373 72, 382 88, 370 107" fill="#ff5500" opacity="0.85"/>
+  <path d="M 360 107 C 355 95, 368 82, 363 68 C 372 80, 375 96, 365 107" fill="#ffaa00" opacity="0.7"/>
+  <!-- Top-right flame -->
+  <path d="M 438 163 C 452 150, 474 155, 482 140 C 476 158, 465 172, 445 168" fill="#ff4400" opacity="0.8"/>
+  <path d="M 440 165 C 452 155, 470 158, 476 146 C 470 162, 460 172, 444 170" fill="#ff8800" opacity="0.65"/>
+  <!-- Right flame (toward armor) -->
+  <path d="M 476 218 C 492 210, 508 216, 516 205 C 512 220, 500 230, 480 226" fill="#ff5500" opacity="0.8"/>
+  <!-- Bottom-right flame -->
+  <path d="M 438 287 C 454 298, 474 294, 483 308 C 474 292, 462 278, 446 280" fill="#ff4400" opacity="0.8"/>
+  <path d="M 440 285 C 454 294, 470 292, 478 304 C 470 290, 460 278, 446 280" fill="#ff9900" opacity="0.65"/>
+  <!-- Bottom flame -->
+  <path d="M 355 343 C 348 360, 370 375, 362 392 C 373 378, 382 362, 370 343" fill="#ff5500" opacity="0.85"/>
+  <path d="M 360 343 C 355 355, 368 368, 363 382 C 372 370, 375 356, 365 343" fill="#ffaa00" opacity="0.7"/>
+  <!-- Bottom-left flame -->
+  <path d="M 283 287 C 269 300, 249 295, 240 310 C 248 292, 260 279, 278 280" fill="#ff4400" opacity="0.75"/>
+  <!-- Left flame -->
+  <path d="M 248 218 C 232 210, 214 218, 207 206 C 212 222, 225 232, 244 226" fill="#ff5500" opacity="0.7"/>
+  <!-- Top-left flame -->
+  <path d="M 283 163 C 269 150, 250 155, 241 142 C 248 159, 258 172, 276 167" fill="#ff4400" opacity="0.75"/>
+
+  <!-- ── PROJECTILE ── -->
+  <!-- Energy aura layer around projectile (glowing halo) -->
+  <rect x="155" y="200" width="430" height="50" rx="25" fill="#7722ff" opacity="0.18" filter="url(#soft-glow)"/>
+
+  <!-- Tail flare (exhaust/back blast) -->
+  <path d="M 160 219 C 120 213, 80 210, 40 215 C 80 218, 120 220, 158 222" fill="#6633cc" opacity="0.4" filter="url(#soft-glow)"/>
+  <path d="M 160 231 C 120 237, 80 240, 40 235 C 80 232, 120 230, 158 228" fill="#6633cc" opacity="0.4" filter="url(#soft-glow)"/>
+  <path d="M 160 225 C 100 225, 60 225, 20 225" stroke="#aa88ff" stroke-width="6" stroke-opacity="0.35" fill="none" stroke-linecap="round"/>
+  <path d="M 160 225 C 100 225, 60 225, 20 225" stroke="#ddbfff" stroke-width="2" stroke-opacity="0.5"  fill="none" stroke-linecap="round"/>
+
+  <!-- Projectile tail section (boat-tail) -->
+  <path d="M 160 219 L 185 210 L 185 240 L 160 231 Z" fill="url(#proj-tail)"/>
+
+  <!-- Projectile main body -->
+  <rect x="185" y="210" width="360" height="30" fill="url(#proj-body)"/>
+
+  <!-- Rifling grooves on the body (diagonal slanted lines, suggesting spin) -->
+  <!-- Grooves go from upper-left to lower-right (right-hand twist) -->
+  <g stroke="#7a4e00" stroke-width="1.8" stroke-opacity="0.70">
+    <line x1="205" y1="210" x2="220" y2="240"/>
+    <line x1="235" y1="210" x2="250" y2="240"/>
+    <line x1="265" y1="210" x2="280" y2="240"/>
+    <line x1="295" y1="210" x2="310" y2="240"/>
+    <line x1="325" y1="210" x2="340" y2="240"/>
+    <line x1="355" y1="210" x2="370" y2="240"/>
+    <line x1="385" y1="210" x2="400" y2="240"/>
+    <line x1="415" y1="210" x2="430" y2="240"/>
+    <line x1="445" y1="210" x2="460" y2="240"/>
+    <line x1="475" y1="210" x2="490" y2="240"/>
+    <line x1="505" y1="210" x2="520" y2="240"/>
+    <line x1="530" y1="210" x2="545" y2="240"/>
+  </g>
+  <!-- Lighter highlight grooves (gives 3D ribbed look) -->
+  <g stroke="#f0d060" stroke-width="0.8" stroke-opacity="0.35">
+    <line x1="220" y1="210" x2="235" y2="240"/>
+    <line x1="250" y1="210" x2="265" y2="240"/>
+    <line x1="280" y1="210" x2="295" y2="240"/>
+    <line x1="310" y1="210" x2="325" y2="240"/>
+    <line x1="340" y1="210" x2="355" y2="240"/>
+    <line x1="370" y1="210" x2="385" y2="240"/>
+    <line x1="400" y1="210" x2="415" y2="240"/>
+    <line x1="430" y1="210" x2="445" y2="240"/>
+    <line x1="460" y1="210" x2="475" y2="240"/>
+    <line x1="490" y1="210" x2="505" y2="240"/>
+    <line x1="520" y1="210" x2="535" y2="240"/>
+  </g>
+
+  <!-- Top highlight on body (specular) -->
+  <rect x="185" y="211" width="360" height="9" rx="2" fill="white" fill-opacity="0.18"/>
+  <!-- Bottom shadow on body -->
+  <rect x="185" y="232" width="360" height="8" rx="2" fill="black" fill-opacity="0.18"/>
+
+  <!-- Nose cone (ogive tip — tapered to point) -->
+  <path d="M 545 210 Q 580 215, 595 225 Q 580 235, 545 240 Z" fill="url(#proj-nose)"/>
+  <!-- Nose highlight -->
+  <path d="M 545 212 Q 572 215, 587 222 Q 572 217, 545 214 Z" fill="white" fill-opacity="0.22"/>
+  <!-- Nose tip glow (hot, velocity) -->
+  <circle cx="595" cy="225" r="6" fill="#ffee88" opacity="0.9" filter="url(#tight-glow)"/>
+
+  <!-- Rotating band (copper band near back of body, classic artillery feature) -->
+  <rect x="210" y="210" width="14" height="30" rx="1" fill="#b86820"/>
+  <rect x="212" y="211" width="10" height="5" rx="1" fill="#e8a040" opacity="0.5"/>
+
+  <!-- ── SPARKS AND DEBRIS ── -->
+  <!-- Impact sparks flying from nose area and armor contact -->
+  <g filter="url(#spark-blur)" opacity="0.9">
+    <circle cx="598" cy="175" r="3"   fill="#ffff88"/>
+    <circle cx="612" cy="162" r="2"   fill="#ffcc44"/>
+    <circle cx="622" cy="178" r="2.5" fill="#ffaa00"/>
+    <circle cx="635" cy="168" r="1.8" fill="#ff8800"/>
+    <circle cx="648" cy="190" r="2"   fill="#ffcc66"/>
+    <circle cx="596" cy="272" r="3"   fill="#ffff88"/>
+    <circle cx="610" cy="285" r="2.2" fill="#ffcc44"/>
+    <circle cx="625" cy="275" r="2"   fill="#ffaa00"/>
+    <circle cx="637" cy="260" r="1.8" fill="#ff8800"/>
+  </g>
+  <!-- Flying spark streaks -->
+  <g stroke-linecap="round" fill="none" opacity="0.75">
+    <line x1="600" y1="205" x2="618" y2="188" stroke="#ffee66" stroke-width="1.5"/>
+    <line x1="604" y1="200" x2="626" y2="178" stroke="#ffbb33" stroke-width="1.2"/>
+    <line x1="608" y1="215" x2="640" y2="205" stroke="#ffcc44" stroke-width="1.2"/>
+    <line x1="600" y1="245" x2="616" y2="264" stroke="#ffee66" stroke-width="1.5"/>
+    <line x1="604" y1="250" x2="628" y2="272" stroke="#ffbb33" stroke-width="1.2"/>
+    <line x1="610" y1="235" x2="644" y2="243" stroke="#ffcc44" stroke-width="1.2"/>
+  </g>
+
+  <!-- ── FOREGROUND ENERGY RING OVERLAY ── -->
+  <!-- Bright ring sheen pass (very thin, sharp) -->
+  <circle cx="360" cy="225" r="90" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.12"/>
+
+  <!-- ── TITLE LABEL ── -->
+  <text x="400" y="432"
+        font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="11" font-weight="600" letter-spacing="3"
+        fill="#9977cc" text-anchor="middle" opacity="0.7">
+    ARK OF THE COVENANT  ·  HIGH-PENETRATION PROJECTILE
+  </text>
+</svg>

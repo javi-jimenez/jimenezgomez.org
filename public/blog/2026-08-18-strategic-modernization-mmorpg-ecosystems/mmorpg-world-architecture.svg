@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">One Middle-earth architecture concept</title>
+  <desc id="desc">Infographic illustrating dynamic scaling, free progression, and full map relevance for MMORPG world design.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="820" fill="url(#bg)"/>
+
+  <text x="80" y="96" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">One Middle-earth: Unified World Architecture</text>
+  <text x="80" y="142" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="28">Design goal: remove legacy barriers and keep the entire world playable at all times</text>
+
+  <g transform="translate(80,210)">
+    <rect width="1240" height="520" rx="24" fill="url(#card)" stroke="#94a3b8"/>
+
+    <circle cx="260" cy="260" r="160" fill="#dbeafe" stroke="#3b82f6" stroke-width="3"/>
+    <circle cx="620" cy="180" r="140" fill="#ccfbf1" stroke="#14b8a6" stroke-width="3"/>
+    <circle cx="930" cy="300" r="150" fill="#ffedd5" stroke="#f97316" stroke-width="3"/>
+
+    <path d="M410 230l168-36M748 220l148 58" stroke="#0f172a" stroke-width="4" fill="none" stroke-dasharray="10 10"/>
+
+    <g font-family="Segoe UI, Arial, sans-serif" fill="#0f172a">
+      <text x="160" y="250" font-size="30" font-weight="700">Dynamic</text>
+      <text x="170" y="288" font-size="30" font-weight="700">Scaling</text>
+      <text x="98" y="334" font-size="20">Any level can enter any zone</text>
+
+      <text x="555" y="176" font-size="30" font-weight="700">Free</text>
+      <text x="510" y="214" font-size="30" font-weight="700">Progression</text>
+      <text x="496" y="256" font-size="20">No forced linear path</text>
+
+      <text x="854" y="298" font-size="30" font-weight="700">World</text>
+      <text x="808" y="336" font-size="30" font-weight="700">Relevance</text>
+      <text x="790" y="376" font-size="20">Every region stays populated</text>
+    </g>
+
+    <rect x="120" y="430" width="1000" height="58" rx="12" fill="#0f172a"/>
+    <text x="164" y="468" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="600">Outcome: Lower churn, stronger social density, and better onboarding conversion</text>
+  </g>
+</svg>

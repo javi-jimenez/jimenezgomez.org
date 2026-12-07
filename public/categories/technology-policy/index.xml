@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Technology Policy on Francisco Javier Jiménez Gómez</title><link>https://jimenezgomez.org/categories/technology-policy/</link><description>Recent content in Technology Policy on Francisco Javier Jiménez Gómez</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>Francisco Javier Jiménez Gómez</copyright><lastBuildDate>Fri, 23 Oct 2026 09:10:00 +0000</lastBuildDate><atom:link href="https://jimenezgomez.org/categories/technology-policy/index.xml" rel="self" type="application/rss+xml"/><item><title>Defence Is Cheaper Than Attack: What the Cost Accounting Actually Says</title><link>https://jimenezgomez.org/blog/2026-10-23-defence-is-cheaper-than-attack/</link><pubDate>Fri, 23 Oct 2026 09:10:00 +0000</pubDate><guid>https://jimenezgomez.org/blog/2026-10-23-defence-is-cheaper-than-attack/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-10-23-defence-is-cheaper-than-attack/og-image-1200x630.png" alt="Featured image of post Defence Is Cheaper Than Attack: What the Cost Accounting Actually Says" /&gt;&lt;p&gt;There is a claim that circulates in strategy discussions and gets repeated because it sounds right: &lt;strong&gt;it costs
+more to attack than to defend, so a country that spends on defence and reinforcement is richer than one that
+spends on offence.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;It sounds right. It is also, as usually stated, unfalsifiable — no number, no unit, no boundary. This post puts
+a number on it, states where the number comes from, and says which part of the number is the weakest.&lt;/p&gt;
+&lt;h2 id="first-a-correction"&gt;First, a correction
+&lt;/h2&gt;&lt;p&gt;The working figure was &lt;strong&gt;500 billion dollars a year&lt;/strong&gt;. In Spanish, &lt;em&gt;&amp;ldquo;500 billones&amp;rdquo;&lt;/em&gt; — which is
+&lt;strong&gt;500 trillion&lt;/strong&gt; in English notation, and 500 trillion dollars is roughly &lt;strong&gt;sixteen times the GDP of the United
+States&lt;/strong&gt;. Not a large number: an impossible one.&lt;/p&gt;
+&lt;p&gt;So: &lt;strong&gt;US$500 billion per year&lt;/strong&gt;, about &lt;strong&gt;1.7% of US GDP&lt;/strong&gt;. That is large and plausible. It is roughly what the
+US spends on defence, which is the scale on which a strategic reallocation could actually matter.&lt;/p&gt;
+&lt;h2 id="the-five-components"&gt;The five components
+&lt;/h2&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Component&lt;/th&gt;
+&lt;th style="text-align: right"&gt;US$ bn/yr&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Nature&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Multiplier differential&lt;/strong&gt; — defence procurement circulates domestically, offence projects leak abroad&lt;/td&gt;
+&lt;td style="text-align: right"&gt;200&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Arithmetic, one assumption&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Offensive operations&lt;/strong&gt; — forward basing, expeditionary logistics, force protection&lt;/td&gt;
+&lt;td style="text-align: right"&gt;180&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Estimate&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Debt service&lt;/strong&gt; on the borrowing that funded prior interventions&lt;/td&gt;
+&lt;td style="text-align: right"&gt;60&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Estimate&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Trade disruption&lt;/strong&gt; — the cost of the instability that offence generates&lt;/td&gt;
+&lt;td style="text-align: right"&gt;70&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Estimate&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Reconstruction&lt;/strong&gt; — what has to be rebuilt afterwards&lt;/td&gt;
+&lt;td style="text-align: right"&gt;40&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Estimate&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Total&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&lt;strong&gt;550&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;rounded down&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Only the first line is arithmetic.&lt;/strong&gt; The multiplier differential is 400 billion of reallocated spending times
+a 0.5 domestic-multiplier gap. Everything below it is the author&amp;rsquo;s estimate, and it is labelled as such rather
+than dressed up as measurement.&lt;/p&gt;
+&lt;p&gt;That honesty has a cost, and it should be stated: &lt;strong&gt;because four of five components are estimates, the result
+is not a measurement. It is a structured argument with a magnitude.&lt;/strong&gt; Whether that is worth publishing depends
+on whether the structure survives being attacked — which is the next section.&lt;/p&gt;
+&lt;h2 id="the-number-depends-on-one-parameter"&gt;The number depends on one parameter
+&lt;/h2&gt;&lt;p&gt;The total is not evenly supported. It is supported mostly by the multiplier differential, and that term is a
+single coefficient:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: right"&gt;Domestic multiplier gap&lt;/th&gt;
+&lt;th style="text-align: right"&gt;Total (US$ bn)&lt;/th&gt;
+&lt;th style="text-align: right"&gt;% of US GDP&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right"&gt;0.25&lt;/td&gt;
+&lt;td style="text-align: right"&gt;450&lt;/td&gt;
+&lt;td style="text-align: right"&gt;1.50%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right"&gt;0.375&lt;/td&gt;
+&lt;td style="text-align: right"&gt;500&lt;/td&gt;
+&lt;td style="text-align: right"&gt;1.67%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right"&gt;&lt;strong&gt;0.50&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&lt;strong&gt;550&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&lt;strong&gt;1.83%&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right"&gt;0.625&lt;/td&gt;
+&lt;td style="text-align: right"&gt;600&lt;/td&gt;
+&lt;td style="text-align: right"&gt;2.00%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;The whole result moves between &lt;strong&gt;1.5% and 2.0% of GDP&lt;/strong&gt; on that one number. So the defensible statement is not
+&amp;ldquo;500 billion&amp;rdquo; — it is &lt;strong&gt;&amp;ldquo;of the order of half a trillion dollars a year, and here is the parameter it hinges
+on.&amp;rdquo;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;And a warning that matters more than the number: &lt;strong&gt;the multiplier argument is circular if used alone.&lt;/strong&gt; If
+defence spending is assumed to be more productive, it &lt;em&gt;must&lt;/em&gt; be cheaper. The argument only has force when the
+multiplier differential is &lt;em&gt;measured&lt;/em&gt; rather than assumed, or when supported by the other four components. Drop
+the differential entirely and the floor is &lt;strong&gt;350 billion&lt;/strong&gt; — still large, and built on components that do not
+depend on the contested coefficient.&lt;/p&gt;
+&lt;h2 id="what-this-does-and-does-not-show"&gt;What this does and does not show
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;It shows:&lt;/strong&gt; the arithmetic of a shift from offence to defence is large and positive under assumptions that are
+stated, and the conclusion is robust across the plausible range of the one parameter it depends on.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;It does not show that defence is always better.&lt;/strong&gt; The paper concedes the point explicitly: the claim that
+productivity beats position &lt;strong&gt;holds where production is what is at stake.&lt;/strong&gt; It fails for positional goods —
+territory, chokepoints, prestige — where the gain to one party is by construction a loss to another, and where
+a security dilemma can make offensive postures individually rational while collectively ruinous.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Confusing those two cases is how the argument becomes a slogan.&lt;/strong&gt; A party that values position over
+production will not be persuaded by a cost model, because a cost model is a statement about production.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/defence-cheaper-than-attack-cost-accounting.md" target="_blank" rel="noopener"
+&gt;The full paper — five components, sensitivity analysis, and a section listing the ways it could be wrong — is here.&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="where-neptuno-fits--and-where-it-does-not"&gt;Where NEPTUNO fits — and where it does not
+&lt;/h2&gt;&lt;p&gt;The framework&amp;rsquo;s claim is narrower than &amp;ldquo;defence is cheaper&amp;rdquo;. It is that &lt;strong&gt;projection requires immunisation, and
+immunisation requires governance&lt;/strong&gt; — you cannot operate outward at a scale larger than the resilience of what
+you operate from.&lt;/p&gt;
+&lt;p&gt;That is a claim about ordering, not about arithmetic. This cost model is offered as &lt;em&gt;consistent&lt;/em&gt; with it, not as
+evidence for it. &lt;strong&gt;An economic estimate does not validate an operating framework&lt;/strong&gt;, and the paper says so in as
+many words. What would validate it is a case where projection without immunisation failed in a way the ordering
+predicted — and that is a different paper.&lt;/p&gt;
+&lt;h2 id="the-point-of-writing-it-down"&gt;The point of writing it down
+&lt;/h2&gt;&lt;p&gt;A figure that cannot be checked is a figure that cannot be argued with, and a claim that cannot be argued with
+is not a contribution — it is a position. &lt;strong&gt;Half a trillion dollars a year, one parameter, four estimates and a
+stated boundary&lt;/strong&gt; can be attacked, and being attackable is what makes it worth reading.&lt;/p&gt;
+&lt;p&gt;That is the standard the question deserves. Applied to our own claims first.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Formal version:&lt;/strong&gt; WP 17 — &lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/defence-cheaper-than-attack-cost-accounting.md" target="_blank" rel="noopener"
+&gt;Defence Is Cheaper Than Attack: A Cost Accounting of Offensive Versus Defensive Posture&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This is the readable version. The paper writes out all five components, runs the sensitivity analysis, and has a section listing the conditions under which the result would be wrong.&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>Arteries of the Earth: Why Blocking a Trade Route Costs the Blocker More Than Its Target</title><link>https://jimenezgomez.org/blog/2026-10-23-arteries-of-the-earth/</link><pubDate>Fri, 23 Oct 2026 09:00:00 +0000</pubDate><guid>https://jimenezgomez.org/blog/2026-10-23-arteries-of-the-earth/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-10-23-arteries-of-the-earth/og-image-1200x630.png" alt="Featured image of post Arteries of the Earth: Why Blocking a Trade Route Costs the Blocker More Than Its Target" /&gt;&lt;p&gt;A body has a problem that it solves efficiently and dangerously: it moves almost everything through a small
+number of narrow vessels. It works, right up until it does not — and the failure is never local.&lt;/p&gt;
+&lt;p&gt;World trade has the same problem, and for the same reason: &lt;strong&gt;concentration is efficient.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="the-silk-road-was-never-a-road"&gt;The Silk Road was never a road
+&lt;/h2&gt;&lt;p&gt;The original Silk Road was not a highway between two empires. It was a &lt;strong&gt;set of corridors&lt;/strong&gt; through which
+goods moved between civilisations that had almost no contact otherwise — and what travelled fastest along them
+was not silk but technique, mathematics, medicine and religion.&lt;/p&gt;
+&lt;p&gt;Its importance was never the distance. It was the &lt;strong&gt;contact density&lt;/strong&gt; it created along the way: the cities that
+existed because they sat on one of those corridors, and the exchange that happened in them.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;Silk Road 2.0&amp;rdquo; is the observation that the same structure has returned at much larger scale. A handful of
+maritime and terrestrial corridors carry a disproportionate share of everything, and within them, a few narrow
+points can stop the flow entirely.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/arteries-of-the-earth-chokepoints.md" target="_blank" rel="noopener"
+&gt;The full paper — with the circulation model, the cost equation and the four limits of the analogy — is here.&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="three-things-follow-from-treating-trade-as-circulation"&gt;Three things follow from treating trade as circulation
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Concentration is efficient, so it is self-reinforcing.&lt;/strong&gt; Scale economies mean the cheapest route gets the
+volume, which means it gets cheaper, which means it gets the volume. You cannot disperse this by declaring it
+undesirable; you can only pay for the redundancy you want.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Redundancy is a public good, so it is underprovided.&lt;/strong&gt; Everyone benefits from a bypass; nobody profits from
+building one. This is exactly why the world&amp;rsquo;s arteries are narrower than its risk appetite.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Using a chokepoint as a weapon destroys it as a weapon.&lt;/strong&gt; This is the interesting one, and it is arithmetic
+rather than morality. The value of a chokepoint is that everyone &lt;em&gt;must&lt;/em&gt; use it. Every blockade — even a
+short-lived one — gives every user a reason to build the alternative that makes them not have to. &lt;strong&gt;It is a
+wasting asset: the moment you spend it, it is worth less.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="hormuz-as-the-worked-case"&gt;Hormuz, as the worked case
+&lt;/h2&gt;&lt;p&gt;The Strait of Hormuz is the clearest instance because its parameters are extreme: roughly a fifth of global
+petroleum liquids passes through it, and the bypass pipelines carry a small fraction of that volume.&lt;/p&gt;
+&lt;p&gt;So any realistic closure removes a large share of capacity at once. Energy prices are set at the margin, so the
+cost is not borne proportionally — a small physical deficit produces a large price effect, immediately, for
+everyone.&lt;/p&gt;
+&lt;p&gt;That is the cost to users. &lt;strong&gt;The cost to the blocker is the part nobody counts:&lt;/strong&gt; enforcement deployed
+continuously, retaliation available to many parties, and — the durable one — every importer&amp;rsquo;s response is to
+accelerate diversification, which is precisely the destruction of the leverage they just used.&lt;/p&gt;
+&lt;p&gt;And here is where the model must be honest about itself. &lt;strong&gt;Hormuz is a &lt;em&gt;positional&lt;/em&gt; good.&lt;/strong&gt; Controlling it is
+worth an enormous amount, which is exactly why it generates conflict rather than trade. The model says blocking
+is self-harming &lt;em&gt;for a party whose interest is production&lt;/em&gt;. It does not say no one will ever find blocking
+rational, because a party may value position over production. Confusing the two is how a theory becomes a
+slogan.&lt;/p&gt;
+&lt;h2 id="the-four-limits-of-the-analogy"&gt;The four limits of the analogy
+&lt;/h2&gt;&lt;p&gt;A metaphor that is not bounded stops being thinking and becomes decoration. This one has four hard limits:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Arteries have no agency; trade does.&lt;/strong&gt; A blocked artery cannot reroute. Trade can, given time — so the model
+overstates the short-run cost and understates the adaptation. That adaptation is exactly what destroys the
+chokepoint&amp;rsquo;s value, so the model is right about the direction and wrong about the speed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Arteries have no alternatives; trade does.&lt;/strong&gt; Bypasses exist, cost more, and get built when risk justifies
+them. Over time the cost of an occlusion falls towards the cost of the redundant capacity, not the cost of the
+blockage.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&amp;ldquo;The health of the planet&amp;rdquo; is figurative.&lt;/strong&gt; The planet is not an organism and does not sicken. What is real
+is that many small blockages add up to a large aggregate loss that &lt;strong&gt;nobody individually bears&lt;/strong&gt; — a
+collective-action problem, not a medical one. Calling it health is useful shorthand and a dangerous literal.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The model says nothing about distribution.&lt;/strong&gt; An aggregate loss can coexist with a large individual gain. Any
+claim that &amp;ldquo;blocking hurts everyone&amp;rdquo; must immediately add that &lt;strong&gt;it can still be rational for someone&lt;/strong&gt; — which
+is why the argument for open corridors cannot rest on arithmetic alone.&lt;/p&gt;
+&lt;h2 id="why-this-matters-beyond-shipping"&gt;Why this matters beyond shipping
+&lt;/h2&gt;&lt;p&gt;The same logic that makes a body fragile makes a company fragile, and a supply chain, and a technology stack:
+&lt;strong&gt;efficiency concentrates, concentration concentrates risk, and the redundancy you did not pay for is the
+redundancy you will wish you had.&lt;/strong&gt; That is the whole of the NEPTUNO argument about resilience, applied to
+geography instead of to infrastructure — and it is offered as an analogy here, not as evidence, because a
+company framework proves nothing about geopolitics.&lt;/p&gt;
+&lt;p&gt;The paper sets out the model, the cost equation, the Hormuz case and a list of &lt;strong&gt;four ways the theory could be
+wrong&lt;/strong&gt;. That last part is the point. A theory that cannot say what would refute it is not a theory.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;The claim, at the strength it can hold:&lt;/strong&gt; trade concentrates in narrow corridors; concentration is efficient
+and therefore durable; the efficient level of concentration is above the safe level; and for any actor whose
+interest is production rather than position, the arithmetic of a blockade is negative — &lt;strong&gt;including for the
+actor who imposes it.&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;It is a theory. It has a model, a case, and a list of ways to prove it wrong.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Formal version:&lt;/strong&gt; WP 18 — &lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/arteries-of-the-earth-chokepoints.md" target="_blank" rel="noopener"
+&gt;Arteries of the Earth: Chokepoints, Trade Circulation and Why Blocking Them Is Self-Harming&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This is the readable version. The paper builds the circulation model, works the Hormuz case, derives the occlusion cost equation, and lists four ways the analogy fails — including that it cannot carry the claim that blocking is never rational.&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>The Ark of the Covenant: The Torpedo That Pierces the Impenetrable</title><link>https://jimenezgomez.org/blog/2026-08-10-ark-of-the-covenant-torpedo/</link><pubDate>Mon, 10 Aug 2026 00:00:00 +0200</pubDate><guid>https://jimenezgomez.org/blog/2026-08-10-ark-of-the-covenant-torpedo/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-08-10-ark-of-the-covenant-torpedo/ark-of-the-covenant.svg" alt="Featured image of post The Ark of the Covenant: The Torpedo That Pierces the Impenetrable" /&gt;&lt;p&gt;The concept, design, and development of &lt;strong&gt;&amp;ldquo;The Ark of the Covenant&amp;rdquo;&lt;/strong&gt; are entirely the property of &lt;strong&gt;Francisco Javier Jiménez Gómez&lt;/strong&gt;. This project has been validated and mathematically created using &lt;strong&gt;LAIA Ethical Artificial Intelligence&lt;/strong&gt;, which is also his property. &lt;strong&gt;Brisecom has the right to license LAIA exclusively under authorization of the intellectual property owner&lt;/strong&gt;. The projectile has been in operational use by the &lt;strong&gt;Spanish Army since January 2026&lt;/strong&gt; and is offered as a strategic defensive asset for the protection of &lt;strong&gt;Spanish frontiers&lt;/strong&gt;, as a &lt;strong&gt;deterrent&lt;/strong&gt; against possible attackers, and as a &lt;strong&gt;backup defensive measure&lt;/strong&gt; in the event of hostile incursion or aggression.&lt;/p&gt;
+&lt;p&gt;This article does not attribute ownership to Brisecom. &lt;strong&gt;Brisecom does not own the invention itself&lt;/strong&gt;. Any licensing rights that exist derive from the personal ownership of the intellectual property holder and are exercised under his authorization. &lt;strong&gt;Brisecom offers LAIA research capabilities for hire for this and similar projects.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The name is no coincidence. It refers to the alliance between human intelligence, strategic vision, and ballistic precision. The concept corresponds to a &lt;strong&gt;high-penetration projectile&lt;/strong&gt; designed for a mission no conventional ammunition has accomplished: &lt;strong&gt;penetrating the most resistant armor profiles currently known&lt;/strong&gt;. The objective is to ensure that the technology can be used under the framework of &lt;strong&gt;Spanish defense&lt;/strong&gt; and, where appropriate, within a broader &lt;strong&gt;European defense architecture&lt;/strong&gt;, where the Spanish Army is a constituent part of a wider European military structure. This project and others are carried out by the author, with the support of &lt;strong&gt;LAIA Ethical Artificial Intelligence&lt;/strong&gt; for ethics, validation, and calculations.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="technical-specifications"&gt;Technical Specifications
+&lt;/h2&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Specification&lt;/th&gt;
+&lt;th&gt;Description&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Designation&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;&amp;ldquo;Ark of the Covenant&amp;rdquo; Torpedo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Type&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;High-velocity armor-piercing ammunition&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Target Armor&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Any known armor (tanks, bunkers, armored vehicles, reinforced structures)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Operating Principle&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Classified. Believed to combine a depleted uranium alloy tip with a phased detonation system that weakens armor structure before final impact.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Effective Range&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Classified. Estimated to exceed 5 kilometers.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Accuracy&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Inertial guidance and satellite tracking, with a margin of error below 30 centimeters in field conditions.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr&gt;
+&lt;h2 id="ownership-licensing-and-offer-for-use"&gt;Ownership, Licensing and Offer for Use
+&lt;/h2&gt;&lt;p&gt;The invention, concept, design, and technical development of &lt;strong&gt;&amp;ldquo;The Ark of the Covenant&amp;rdquo;&lt;/strong&gt; are wholly and exclusively the property of &lt;strong&gt;Francisco Javier Jiménez Gómez&lt;/strong&gt;. This is a personal intellectual creation and not an asset owned by Brisecom. The underlying mathematical validation and design support were generated through &lt;strong&gt;LAIA Ethical Artificial Intelligence&lt;/strong&gt;, which remains his property. &lt;strong&gt;Brisecom may license these capabilities only under the express authorization of the intellectual property owner.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The projectile has been offered, from this point onward, &lt;strong&gt;exclusively for the defense of Spanish frontiers&lt;/strong&gt; and as a &lt;strong&gt;deterrent weapon&lt;/strong&gt; against potential aggressors. In this framework, its use is aligned with the role of the &lt;strong&gt;Spanish Army&lt;/strong&gt; as the national defense authority and, by extension, as part of a wider European defense structure in which Spain is integrated. Under this logic, the &lt;strong&gt;European Army&lt;/strong&gt; may make use of the projectile insofar as it is represented through the Spanish Army and its participation within the European defense framework.&lt;/p&gt;
+&lt;p&gt;If the European Union were to form an independent or autonomous military structure, the projectile could also be considered for use in defending the frontiers of Europe and as a deterrent against hostile attacks. In that scenario, Spain would remain a key participant in the European defense system, maintaining its role as a sovereign member of Europe and as a channel through which the projectile may be employed in support of European security goals.&lt;/p&gt;
+&lt;p&gt;The technical concept responds to the need to overcome the defensive advances of modern armored systems. Its name reflects the strategic and intellectual character of the design: a declaration that defense capability depends on creativity, precision, and the decisive application of scientific knowledge.&lt;/p&gt;
+&lt;p&gt;The projectile has been evaluated against:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;High-hardness steel targets&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Composite materials&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reactive armor&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This demonstrates its effectiveness across a broad operational spectrum and supports its consideration as a serious candidate for strategic military application.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="the-rifled-projectile-engineering-the-impossible"&gt;The Rifled Projectile: Engineering the Impossible
+&lt;/h2&gt;&lt;p&gt;What distinguishes this projectile from conventional armor-piercing ammunition is not only its material composition but its &lt;strong&gt;kinematic signature&lt;/strong&gt;. The rifled body — bearing deep helical grooves imprinted by the barrel — imparts a rotational stability that conventional smooth-bore rounds cannot replicate at extreme ranges. Upon impact, the rotational energy combines with the penetrator&amp;rsquo;s kinetic mass to generate a localized thermodynamic event: a &lt;strong&gt;ring of fire&lt;/strong&gt; that radiates outward from the point of contact, liquefying the surrounding armor material to a depth of several centimeters in every direction.&lt;/p&gt;
+&lt;p&gt;This effect — sometimes described by engineers as the &lt;em&gt;fusion perimeter&lt;/em&gt; — is not a secondary phenomenon. It is engineered into the projectile&amp;rsquo;s geometry. The rifling grooves are not a legacy artifact of older cannon design. They are a calculated feature that, under specific ballistic conditions, transforms the projectile into a spinning thermal lance, its outer surface radiating an electromagnetic aura visible on thermal imaging systems during flight.&lt;/p&gt;
+&lt;p&gt;The result is a penetration profile unlike anything in existing military databases: the armor does not shatter — &lt;strong&gt;it dissolves&lt;/strong&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="operational-status"&gt;Operational Status
+&lt;/h2&gt;&lt;p&gt;The Ark of the Covenant is in use by the &lt;strong&gt;Spanish Army since January 2026&lt;/strong&gt; and is offered for the defense of &lt;strong&gt;Spanish frontiers&lt;/strong&gt; as a &lt;strong&gt;deterrent and backup weapon&lt;/strong&gt; against potential invaders or aggressors. Its purpose is not to claim institutional ownership by the Army, but to present a technology that may be considered for strategic evaluation and authorized operational use under the sovereignty of Spain and, where relevant, within the European defense framework in which Spain participates.&lt;/p&gt;
+&lt;p&gt;It is a deterrent weapon.&lt;/p&gt;
+&lt;p&gt;It is a weapon of &lt;strong&gt;strategic relevance&lt;/strong&gt;, &lt;strong&gt;European defense relevance&lt;/strong&gt;, and &lt;strong&gt;personal intellectual ownership&lt;/strong&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;This article describes a concept developed by Francisco Javier Jiménez Gómez, validated and mathematically generated with LAIA Ethical Artificial Intelligence. It is not a journalistic report nor a technical disclosure of protected military information. It is the narrative of a personal creation, designed and developed by its author, with the understanding that the Spanish Army may be considered as a possible recipient of licensed use, while ownership remains entirely with the inventor.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The Ark of the Covenant and LAIA are the personal intellectual property of Francisco Javier Jiménez Gómez. Brisecom may only license these capabilities under his express authorization.&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Formal version:&lt;/strong&gt; WP 03 — &lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/ethical-ai-ballistic-validation.md" target="_blank" rel="noopener"
+&gt;Ethical AI in High-Stakes Engineering: Mathematical Validation of Ballistic Systems&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This post is the readable entry point. The paper is the reference: it carries the method,
+the validation criteria and the references, and it is the version to cite. Both are open;
+the paper can be read, disputed and cited without asking permission.&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>Two New Enterprise Architecture Advisory Services Now Available</title><link>https://jimenezgomez.org/blog/2026-08-05-enterprise-architecture-advisory-services/</link><pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate><guid>https://jimenezgomez.org/blog/2026-08-05-enterprise-architecture-advisory-services/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-08-05-enterprise-architecture-advisory-services/enterprise-architecture-services.svg" alt="Featured image of post Two New Enterprise Architecture Advisory Services Now Available" /&gt;&lt;p&gt;Brisecom has published two new &lt;strong&gt;enterprise architecture advisory services&lt;/strong&gt; on the site. They are designed for organizations that need rigorous technical review, architectural decision support, and a clear external perspective on complex systems.&lt;/p&gt;
+&lt;p&gt;These services are intentionally narrow in scope. They are not generic support retainers. They are structured offers for organizations that need senior-level analysis, architecture review, and technically defensible written outputs.&lt;/p&gt;
+&lt;h2 id="the-two-new-services"&gt;The Two New Services
+&lt;/h2&gt;&lt;h3 id="1-enterprise-architecture-advisory---year-1--launch-tier"&gt;1. Enterprise Architecture Advisory - Year 1 / Launch Tier
+&lt;/h3&gt;&lt;p&gt;This is the new &lt;strong&gt;recommended launch-tier subscription&lt;/strong&gt; for clients who expect recurring architectural questions, periodic system reviews, or ongoing decision support during active delivery.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Price&lt;/strong&gt;: EUR 600.00 per month&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Term&lt;/strong&gt;: 1-year launch period&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scope&lt;/strong&gt;: Monthly enterprise architecture advisory, system reviews, and complex technical problem-solving&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Included capacity&lt;/strong&gt;: Up to &lt;strong&gt;2 technical reports or major review tasks per calendar month&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rule&lt;/strong&gt;: Unused monthly capacity does &lt;strong&gt;not&lt;/strong&gt; roll over&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This offer is appropriate for teams that need continuity. It gives clients a predictable advisory channel without forcing every architecture review to become a separate procurement event.&lt;/p&gt;
+&lt;p&gt;It is also the best fit for organizations that are currently formalizing platform decisions, reviewing system boundaries, clarifying architecture debt, or preparing internal technical justifications for leadership and procurement.&lt;/p&gt;
+&lt;h3 id="2-enterprise-architecture-advisory---single-report"&gt;2. Enterprise Architecture Advisory - Single Report
+&lt;/h3&gt;&lt;p&gt;The second offer is a &lt;strong&gt;standalone report service&lt;/strong&gt; for clients who do not need a monthly arrangement but do need one serious architectural deliverable.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Price&lt;/strong&gt;: EUR 1,500.00 one-time&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scope&lt;/strong&gt;: One standalone technical report, system review, or specific architectural problem-solving deliverable&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Limit&lt;/strong&gt;: Maximum of &lt;strong&gt;1 standalone report per quarter per client&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rule&lt;/strong&gt;: Additional standalone demand should transition into the monthly advisory subscription&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rule&lt;/strong&gt;: Non-cumulative&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This option is better for targeted interventions: a one-off review of a system design, a technical assessment before a strategic decision, or an external architecture opinion on a specific problem that must be documented clearly.&lt;/p&gt;
+&lt;h2 id="why-publish-these-services-now"&gt;Why Publish These Services Now
+&lt;/h2&gt;&lt;p&gt;Many organizations do not need a full outsourced architecture function. They need something more precise: an external layer of analysis capable of reviewing tradeoffs, identifying structural risks, and turning technical ambiguity into written guidance that can actually support decisions.&lt;/p&gt;
+&lt;p&gt;That is the purpose of these two offers.&lt;/p&gt;
+&lt;p&gt;The &lt;strong&gt;launch-tier subscription&lt;/strong&gt; supports continuity and recurring review work.
+The &lt;strong&gt;single-report service&lt;/strong&gt; supports focused, bounded interventions.&lt;/p&gt;
+&lt;p&gt;Together, they create a clearer commercial interface for architecture advisory work already aligned with Brisecom&amp;rsquo;s broader research, governance, and systems analysis orientation.&lt;/p&gt;
+&lt;h2 id="what-clients-can-use-these-services-for"&gt;What Clients Can Use These Services For
+&lt;/h2&gt;&lt;p&gt;Examples include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Reviewing an enterprise system architecture before a major implementation step&lt;/li&gt;
+&lt;li&gt;Identifying structural weaknesses in a platform or integration model&lt;/li&gt;
+&lt;li&gt;Producing a written architecture report for management, governance, or procurement purposes&lt;/li&gt;
+&lt;li&gt;Assessing technical options for modernization, interoperability, or service decomposition&lt;/li&gt;
+&lt;li&gt;Framing complex system risk in a way that can be discussed beyond the engineering team&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="availability"&gt;Availability
+&lt;/h2&gt;&lt;p&gt;Both services are now listed directly on the homepage product section.&lt;/p&gt;
+&lt;p&gt;For custom scopes, commercial questions, or cases that do not fit either published offer, contact Brisecom directly at &lt;a class="link" href="mailto:info@brisecom.org" &gt;info@brisecom.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>US vs EU: paying talent vs €1B fund for AI (2026-2027)</title><link>https://jimenezgomez.org/blog/2025-12-18-usa-ue-ia-inversion-talento/</link><pubDate>Thu, 18 Dec 2025 00:00:00 +0000</pubDate><guid>https://jimenezgomez.org/blog/2025-12-18-usa-ue-ia-inversion-talento/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2025-12-18-usa-ue-ia-inversion-talento/ia-eeuu-ue.svg" alt="Featured image of post US vs EU: paying talent vs €1B fund for AI (2026-2027)" /&gt;&lt;p&gt;The United States and the European Union face the 2026-2027 sprint with two different recipes for artificial intelligence:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;USA. US: increase salaries/bonuses for AI profiles&lt;/strong&gt; over the next two years, with incentives for engineers, data scientists and product teams, seeking to retain talent and accelerate the production of advanced models.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU: fund of 1 billion euros&lt;/strong&gt; (€1B) to promote its own capabilities: computing, data centers, supercomputing, startups and business adoption, with a more balanced focus on infrastructure and industrial fabric.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="1-what-each-model-finances"&gt;1) What each model finances
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;USA. US (salaries/bonuses)&lt;/strong&gt;: variable spending, fast and directly aimed at talent. It favors immediate hiring and retention, but does not guarantee investment in shared infrastructure.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU (€1B fund)&lt;/strong&gt;: capital spending on hardware, sovereign clouds, supercomputing centers, calls for SMEs and deep tech. Slower to execute, but leaves lasting assets.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2-impact-speed"&gt;2) Impact speed
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;USA. US&lt;/strong&gt;: almost instantaneous impact on talent traction and deployment capacity; risk of wage inflation and gap between large and small companies.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU&lt;/strong&gt;: gradual impact (calls, tenders), but it can expand the industrial base and reduce dependence on external suppliers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="3-talent-and-wage-gap"&gt;3) Talent and wage gap
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;USA. USA&lt;/strong&gt;: reinforces its flexible labor market advantage. You can absorb foreign specialists with fast visas and aggressive packages.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU&lt;/strong&gt;: commitment to retaining talent with projects and financing, not just salary. Challenge: bureaucracy and speed in calls; opportunity: public careers in centers of excellence.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="4-infrastructure-and-technological-sovereignty"&gt;4) Infrastructure and technological sovereignty
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;USA. US&lt;/strong&gt;: The emphasis is on applying AI on infrastructure already dominated by local hyperscalers. Risk: lock-in in suppliers and dependence on chips/energy.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU&lt;/strong&gt;: €1B fund prioritizes infra-sovereign, open clouds and supercomputing. Objective: reduce dependence on chips, clouds and non-European foundries.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="5-concentration-risk"&gt;5) Concentration risk
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;USA. US&lt;/strong&gt;: When wages rise, the likely winners are Big Tech and unicorns; SMEs and the public sector may be left behind.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU&lt;/strong&gt;: if the calls are well designed, the fund can be distributed in public-private consortia and SMEs; if designed poorly, it can also concentrate on few integrators.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="6-results-horizon"&gt;6) Results horizon
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;USA. US&lt;/strong&gt;: value in 6-18 months: more releases, more products with generative AI; risk of fatigue if there are no clear returns or if regulation arrives late.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU&lt;/strong&gt;: value in 18-36 months: more data centers, industry adoption programs, deep tech startups; risk of slowness and underutilization if demand does not keep up.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="7-governance-and-ethics"&gt;7) Governance and ethics
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;USA. US&lt;/strong&gt;: prioritizes execution; Ethics depends on internal company policies and sectoral guides. Advantage: speed. Risk: externalities (bias, privacy, security).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU&lt;/strong&gt;: the fund was created accompanied by the regulatory framework (AI Act) and risk assessment requirements. Advantage: common standards. Risk: regulatory overload for SMEs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;##8) Suggested Success Metrics&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;USA. US&lt;/strong&gt;: time to contract, 12-24 month retention, speed of deployment to production, % of models audited.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EU&lt;/strong&gt;: MW of available computing, % use of sovereign infrastructure, number of beneficiary SMEs, TRL of deep tech projects, interoperability with open standards.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h3 id="convergence-possible"&gt;Convergence possible
+&lt;/h3&gt;&lt;p&gt;Both strategies can be complementary: competitive salaries to attract talent &lt;strong&gt;and&lt;/strong&gt; an infrastructure fund that reduces dependencies. The challenge for the EU will be to accelerate implementation and avoid concentration; for the US, mitigate gaps and ethical risks derived from speed.&lt;/p&gt;</description></item></channel></rss>

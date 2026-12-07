@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="840" viewBox="0 0 1400 840" role="img" aria-labelledby="title desc">
+  <title id="title">Retail vs Classic monetization comparison</title>
+  <desc id="desc">Infographic matrix comparing subscription retail model with buy-to-play classic model across costs and retention factors.</desc>
+
+  <rect width="1400" height="840" fill="#f8fafc"/>
+  <text x="80" y="96" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">Business Model Reform: Retail vs Classic</text>
+  <text x="80" y="140" fill="#334155" font-family="Segoe UI, Arial, sans-serif" font-size="26">Recommended bifurcated economics for sustainable MMORPG operations</text>
+
+  <g transform="translate(80,190)">
+    <rect x="0" y="0" width="1240" height="560" rx="20" fill="#ffffff" stroke="#cbd5e1"/>
+
+    <rect x="0" y="0" width="1240" height="84" rx="20" fill="#0f172a"/>
+    <text x="40" y="54" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Comparison Matrix</text>
+
+    <rect x="340" y="110" width="390" height="390" rx="16" fill="#ecfeff" stroke="#22d3ee"/>
+    <rect x="770" y="110" width="390" height="390" rx="16" fill="#fff7ed" stroke="#fb923c"/>
+
+    <text x="430" y="160" fill="#0e7490" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Retail Live Service</text>
+    <text x="885" y="160" fill="#c2410c" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Classic Static</text>
+
+    <g fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="22">
+      <text x="40" y="220">Content cadence</text>
+      <text x="40" y="290">Operational overhead</text>
+      <text x="40" y="360">Best pricing model</text>
+      <text x="40" y="430">Player barrier to entry</text>
+      <text x="40" y="500">Strategic objective</text>
+
+      <text x="380" y="220">Continuous updates</text>
+      <text x="380" y="290">High and persistent</text>
+      <text x="380" y="360">Subscription</text>
+      <text x="380" y="430">Medium</text>
+      <text x="380" y="500">Recurring engagement</text>
+
+      <text x="810" y="220">Frozen historical content</text>
+      <text x="810" y="290">Lower and predictable</text>
+      <text x="810" y="360">Buy-to-play expansions</text>
+      <text x="810" y="430">Low</text>
+      <text x="810" y="500">Reactivation and goodwill</text>
+    </g>
+  </g>
+</svg>

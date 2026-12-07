@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Investigation on Francisco Javier Jiménez Gómez</title><link>https://jimenezgomez.org/categories/investigation/</link><description>Recent content in Investigation on Francisco Javier Jiménez Gómez</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>Francisco Javier Jiménez Gómez</copyright><lastBuildDate>Fri, 27 Nov 2026 09:50:00 +0100</lastBuildDate><atom:link href="https://jimenezgomez.org/categories/investigation/index.xml" rel="self" type="application/rss+xml"/><item><title>La comida que no se pierde: reparto sin plataforma, sin comisión y sin algoritmo</title><link>https://jimenezgomez.org/blog/2026-11-27-ceres-campo-a-la-mesa/</link><pubDate>Fri, 27 Nov 2026 09:50:00 +0100</pubDate><guid>https://jimenezgomez.org/blog/2026-11-27-ceres-campo-a-la-mesa/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-11-27-ceres-campo-a-la-mesa/ceres-hero.png" alt="Featured image of post La comida que no se pierde: reparto sin plataforma, sin comisión y sin algoritmo" /&gt;&lt;p&gt;Hay un hueco que todo el mundo ve y casi nadie ha sabido cobrar.&lt;/p&gt;
+&lt;p&gt;Cada semana sale del campo producto que no entra en el canal comercial: el calibre
+que no encaja, el excedente de una buena temporada, la parte que el distribuidor no
+quiere esa semana. En paralelo, hay puestos de trabajo y barrios donde la comida
+fresca llega mal, cara o no llega. Y hay gente joven que quiere trabajo propio y no
+un turno asignado por una aplicación que además le pone una nota.&lt;/p&gt;
+&lt;p&gt;La respuesta que se ha dado a ese hueco es siempre la misma: una plataforma de
+reparto. Nosotros publicamos hoy la contraria.&lt;/p&gt;
+&lt;h2 id="el-modelo-en-una-frase"&gt;El modelo, en una frase
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;El producto que se iba a perder, llevado en patinete, bici o a pie por gente joven
+que trabaja por su cuenta, hasta puestos de trabajo y barrios a los que el reparto
+comercial no llega. Sin plataforma, sin comisión, sin reparto asignado.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Se llama &lt;strong&gt;CERES&lt;/strong&gt;. El whitepaper completo —con el modelo económico, el encaje legal
+y el diseño del piloto— se publica en la serie de LAIA, en inglés, porque la serie
+es en inglés; este artículo es la versión para quien tiene que decidir si entra.&lt;/p&gt;
+&lt;h2 id="las-dos-preguntas-que-deciden-si-esto-funciona"&gt;Las dos preguntas que deciden si esto funciona
+&lt;/h2&gt;&lt;p&gt;No son retóricas. Si no se contestan, el proyecto es una buena intención.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Primera: si nadie cobra comisión, ¿quién paga el trabajo?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Hoy, entre lo que cobra el agricultor y lo que paga el comprador hay un margen de
+intermediación. Ese margen no desaparece: en una plataforma se lo queda la
+plataforma. Aquí se queda en la ruta — en quien la hace.&lt;/p&gt;
+&lt;p&gt;Y el modelo se sostiene o no se sostiene con una desigualdad muy simple:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-fallback" data-lang="fallback"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;nº de entregas × kilos por entrega × fracción del margen
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; &amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;kilómetros × coste por kilómetro + horas × lo que la persona quiere ganar
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;De ahí salen tres consecuencias, y son todo el diseño:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;El volumen por entrega importa más que el precio.&lt;/strong&gt; Por eso el objetivo son
+&lt;strong&gt;puestos de trabajo&lt;/strong&gt; —una cocina, un comedor, una oficina con nevera—, donde se
+habla de decenas de kilos y no de una bolsa.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;La distancia es el enemigo y se mide.&lt;/strong&gt; El modelo es urbano-periurbano por
+construcción. València y l&amp;rsquo;Horta son exactamente esa geografía.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Lo que gana el repartidor es un resto, y hay que decirlo como tal.&lt;/strong&gt; Si la
+persona absorbe la volatilidad, el esquema se cae la primera semana mala.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Segunda: si nadie reparte el trabajo, ¿quién coordina?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Porque «que se organicen ellos» no es un mecanismo, es una frase. Lo que proponemos
+tiene tres piezas y ninguna es una aplicación que manda:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Pieza&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Qué es&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;El tablón&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;una lista compartida: qué hay hoy en el campo, qué ruta tiene cada quien, qué se ha comprometido a recoger. Puede ser una pizarra, una hoja o un grupo de mensajes&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;La ruta propia&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;cada ruta pertenece a una persona, de forma permanente, y se puede vender o heredar dentro de la cooperativa. La propiedad sustituye a la asignación&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;La regla del común&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;dos límites que fija la asamblea y no se negocian entrega a entrega: &lt;strong&gt;precio mínimo al agricultor&lt;/strong&gt; y &lt;strong&gt;techo de radio&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Y el modo de fallo, dicho claro: &lt;strong&gt;un tablón que empieza a decir a la gente dónde ir
+es un repartidor con otro nombre&lt;/strong&gt;, y entonces vuelve el problema legal del que
+huíamos. La prueba es mecánica: &lt;em&gt;si alguien puede rechazar una entrega sin coste
+alguno, es un tablón; si rechazar cuesta algo, es un empleador.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id="el-detalle-que-hunde-proyectos-como-este-la-forma-legal"&gt;El detalle que hunde proyectos como este: la forma legal
+&lt;/h2&gt;&lt;p&gt;La pregunta no es «plataforma o no plataforma». Es &lt;strong&gt;quién tiene el poder de dar
+órdenes&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;En España, un repartidor autónomo que recibe instrucciones, horario fijo y
+penalizaciones puede ser reclasificado como asalariado — la doctrina del &lt;em&gt;falso
+autónomo&lt;/em&gt;. Ese riesgo lo asume quien dirige, y en una plataforma se traslada
+sistemáticamente a quien reparte.&lt;/p&gt;
+&lt;p&gt;Por eso la forma recomendada es una &lt;strong&gt;cooperativa de trabajo asociado&lt;/strong&gt;, con la
+opción de autónomo con cartera propia para quien quiera una sola ruta. No es una
+preferencia ideológica: es que en una cooperativa el repartidor &lt;strong&gt;es&lt;/strong&gt; el dueño, así
+que no puede ser dirigido por una aplicación que no es socio y no vota.&lt;/p&gt;
+&lt;p&gt;Con la comida encima vienen tres obligaciones que no dependen de la forma legal:
+registro como operador alimentario antes de la primera entrega, las normas de
+higiene del Reglamento (CE) 852/2004 con trazabilidad un paso atrás y uno adelante, y
+transporte compatible con el producto.&lt;/p&gt;
+&lt;h2 id="lo-que-no-llevamos-y-se-dice-antes-de-que-lo-pregunten"&gt;Lo que no llevamos, y se dice antes de que lo pregunten
+&lt;/h2&gt;&lt;p&gt;Una bici con una caja no es un camión frigorífico. Así que el catálogo se define por
+lo que el transporte a temperatura ambiente &lt;strong&gt;sí&lt;/strong&gt; aguanta:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Producto&lt;/th&gt;
+&lt;th style="text-align: left"&gt;A ambiente, ruta corta&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Patata, cebolla, cítricos, calabaza&lt;/td&gt;
+&lt;td style="text-align: left"&gt;✅ núcleo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Fruta y verdura robusta, mismo día, a la sombra&lt;/td&gt;
+&lt;td style="text-align: left"&gt;✅ núcleo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Hoja verde en verano&lt;/td&gt;
+&lt;td style="text-align: left"&gt;❌ salvo caja isotérmica con hielo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Lácteos, carne, pescado, comida preparada&lt;/td&gt;
+&lt;td style="text-align: left"&gt;❌ fuera de alcance&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;Cualquier cosa que exija registro de temperatura&lt;/td&gt;
+&lt;td style="text-align: left"&gt;❌ fuera de alcance&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Ampliar el catálogo para ganar un cliente es cómo se invita a un incidente
+alimentario.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="los-jóvenes-y-por-qué-no-es-una-línea-de-marketing"&gt;Los jóvenes, y por qué no es una línea de marketing
+&lt;/h2&gt;&lt;p&gt;El capital necesario es casi cero: una bici de segunda mano, una caja y un seguro.
+No hay licencia, ni local, ni flota. La habilidad se aprende en una semana. Y la
+ruta es un territorio que una persona puede &lt;em&gt;tener&lt;/em&gt; — que es exactamente lo que no
+ofrece un puesto de entrada en un almacén.&lt;/p&gt;
+&lt;p&gt;Además, la cooperativa es una escuela de gobierno: los socios jóvenes votan el precio
+mínimo y el radio. Eso es práctica cívica con factura detrás.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Y el contraargumento, que también va escrito:&lt;/strong&gt; repartir es físicamente duro, te
+come la lluvia y el tráfico, y es fácil romantizarlo desde una oficina. Este esquema
+no reclama dignidad por asociación. Reclama tres cosas concretas: el ingreso es
+transparente, la ruta es tuya y tienes voto. Si eso basta o no, lo dirá el piloto.&lt;/p&gt;
+&lt;h2 id="lo-que-este-diseño-no-puede-hacer"&gt;Lo que este diseño no puede hacer
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;No arregla los precios agrícolas.&lt;/strong&gt; Captura una fracción de un margen que ya
+existe; no crea demanda.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No escala más allá de un anillo denso.&lt;/strong&gt; A 40 km el coste del reparto se come el
+margen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No elimina la cadena de frío&lt;/strong&gt;, solo reduce el catálogo a lo que la evita.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No elimina la tentación de convertirse en plataforma.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No tiene todavía ni un número medido.&lt;/strong&gt; Todo lo anterior son fórmulas esperando
+un piloto.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="el-piloto"&gt;El piloto
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;València y l&amp;rsquo;Horta&lt;/strong&gt;, 15 km de radio, entrega a puestos de trabajo y a barrios
+fuera del último kilómetro comercial. Tres productores, cinco rutas, dos entregas por
+ruta y día, objetivo de 25 kg por entrega. Una cooperativa de trabajo asociado con
+cinco socios fundadores, cada uno con su ruta. Doce semanas, de las cuales las dos
+primeras son papeleo legal y cadena de frío, sin repartir nada.&lt;/p&gt;
+&lt;p&gt;Cinco hipótesis fijadas &lt;strong&gt;antes&lt;/strong&gt; de empezar, para que luego no se puedan elegir las
+que salieron bien. La que hay que vigilar es la tercera:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;H3: ningún socio rechaza una entrega por miedo a una penalización&lt;/strong&gt; — es decir,
+el tablón es un tablón.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Si esa falla, el resto da igual: habremos construido otra cosa con otro nombre.&lt;/p&gt;
+&lt;h2 id="leerlo-entero"&gt;Leerlo entero
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Whitepaper (en inglés, PDF y Markdown):&lt;/strong&gt; &lt;a class="link" href="https://laia.brisecom.org/whitepapers/ceres-local-food-logistics/" target="_blank" rel="noopener"
+&gt;https://laia.brisecom.org/whitepapers/ceres-local-food-logistics/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DOI (concepto, siempre la última versión):&lt;/strong&gt; &lt;a class="link" href="https://doi.org/10.5281/zenodo.24583102" target="_blank" rel="noopener"
+&gt;https://doi.org/10.5281/zenodo.24583102&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Serie completa LAIA:&lt;/strong&gt; &lt;a class="link" href="https://laia.brisecom.org/whitepapers/" target="_blank" rel="noopener"
+&gt;https://laia.brisecom.org/whitepapers/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Si eres productor en l&amp;rsquo;Horta, tienes una ruta que quieres montar, o formas parte de
+una cooperativa que ya existe y esto le encaja: escríbenos. Si crees que la
+aritmética no se sostiene, también — es la parte que más nos interesa que alguien
+intente romper.&lt;/p&gt;</description></item><item><title>Count What You Cannot Read: Encrypted Aggregation That Can Be Checked</title><link>https://jimenezgomez.org/blog/2026-11-27-encrypted-audit-aggregation/</link><pubDate>Fri, 27 Nov 2026 09:30:00 +0100</pubDate><guid>https://jimenezgomez.org/blog/2026-11-27-encrypted-audit-aggregation/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-11-27-encrypted-audit-aggregation/encrypted-audit-hero.png" alt="Featured image of post Count What You Cannot Read: Encrypted Aggregation That Can Be Checked" /&gt;&lt;p&gt;There is a specific kind of stalemate in compliance work that nobody enjoys.&lt;/p&gt;
+&lt;p&gt;One party holds the evidence — an access log, an event trail, a database of
+decisions made by a system. Another party is supposed to attest to what happened:
+how many, how often, how severe. The first party will not hand over the records,
+because they identify people, clients, or employees. The second party will not
+accept a number produced by a black box, because a number you cannot verify is a
+rumour with a decimal point.&lt;/p&gt;
+&lt;p&gt;So the audit either does not happen, or it happens on data that has already been
+weakened to the point of being meaningless.&lt;/p&gt;
+&lt;h2 id="the-wrong-question-gets-asked-first"&gt;The wrong question gets asked first
+&lt;/h2&gt;&lt;p&gt;Every conversation about this ends up in the same place: &lt;em&gt;can cryptography compute
+on data without decrypting it?&lt;/em&gt; The answer has been yes since 2009, and the idea
+itself is from 1978. Fully homomorphic encryption is real, it works, and there are
+mature open libraries for it.&lt;/p&gt;
+&lt;p&gt;Which means that question is settled, and asking it is a way of not asking the
+useful one:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;For a given trail and a given query, &lt;strong&gt;how many cryptographic operations does
+the answer cost&lt;/strong&gt;, and &lt;strong&gt;can somebody else check that arithmetic&lt;/strong&gt; without
+owning an FHE stack?&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The first half decides whether a deployment is viable. The second half decides
+whether the result is worth anything in a dispute, an audit, or a procurement.&lt;/p&gt;
+&lt;p&gt;Today we published the answer to both — openly, with a DOI and a timestamp, and
+with the ugly parts left in.&lt;/p&gt;
+&lt;h2 id="what-was-published"&gt;What was published
+&lt;/h2&gt;&lt;p&gt;A specification, a pre-registered evaluation protocol, and a harness. The harness
+is about 1,400 lines of Python with no dependencies beyond the standard library,
+and 25 tests whose expected values are derived &lt;strong&gt;on paper from the specification&lt;/strong&gt;
+rather than recorded from a previous run. If the arithmetic changes, the tests
+have to be re-derived by hand, which is the point.&lt;/p&gt;
+&lt;p&gt;Four aggregates are defined over a typed trail: &lt;code&gt;count&lt;/code&gt;, &lt;code&gt;sum&lt;/code&gt;, &lt;code&gt;histogram&lt;/code&gt;, and
+&lt;code&gt;threshold_count&lt;/code&gt;, each with equality filters. For every one of them the
+specification states the number of ciphertext multiplications, additions,
+rotations and the multiplicative depth it costs, per ciphertext, given the slot
+count.&lt;/p&gt;
+&lt;p&gt;And then there is the part that matters more than the formulas:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The latency column is deliberately empty.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Without a calibration record measured on real hardware, the harness prints
+&lt;code&gt;&amp;quot;latency&amp;quot;: null&lt;/code&gt; and says so in a note. There is no default timing constant
+anywhere in the code. A benchmark whose constants were invented cannot be
+refuted, and an unrefutable benchmark is not evidence — it is decoration.&lt;/p&gt;
+&lt;h2 id="what-this-is-not"&gt;What this is not
+&lt;/h2&gt;&lt;p&gt;It is not a claim to have invented homomorphic encryption. That would be
+embarrassing to say out loud, and it would be the first thing any reviewer
+checked.&lt;/p&gt;
+&lt;p&gt;It is not a working encrypted implementation, either. The encrypted backend is a
+function that &lt;strong&gt;raises &lt;code&gt;NotImplementedError&lt;/code&gt;&lt;/strong&gt;, with a message explaining what a
+conformant implementation would have to satisfy. A stub returning a plausible
+number would have been easier to write and would have made the whole thing
+worthless.&lt;/p&gt;
+&lt;p&gt;What it is: a design and its evaluation protocol, published before the
+implementation exists, so that the design can be attacked by people who do not
+need our permission, our hardware, or an account. Six falsifiable hypotheses are
+stated in advance, along with the thresholds that would make us abandon the
+approach.&lt;/p&gt;
+&lt;h2 id="then-we-verified-our-own-archive-and-it-failed-twice"&gt;Then we verified our own archive, and it failed. Twice.
+&lt;/h2&gt;&lt;p&gt;This is the part worth reading, because it is the part that usually gets
+quietly deleted.&lt;/p&gt;
+&lt;p&gt;The deposit ships a SHA-256 manifest of every file and an RFC 3161 timestamp over
+that manifest from an external authority. The claim is simple: anybody can
+download the archive and check both, without trusting us.&lt;/p&gt;
+&lt;p&gt;We did exactly that, as a stranger would, after publishing:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Version 1.0.0 failed.&lt;/strong&gt; The files were uploaded, but the manifest and the
+timestamp were not. So the proof pointed at a file that a reader could not
+obtain. The seal was real, and the chain was broken at the last step — which is
+worse than not sealing at all, because it looks finished.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Version 1.0.1 failed too.&lt;/strong&gt; Manifest and seal were now included, but the
+publishing script rewrote the citation file &lt;em&gt;after&lt;/em&gt; sealing it. Anyone
+downloading the archive would have found a manifest whose own contents no longer
+matched the hash that had been signed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Version 1.0.2 is the first one that verifies end to end&lt;/strong&gt; from the public record
+alone: 26 of 26 hashes match, and the timestamp verifies against the bundled
+certificate chain.&lt;/p&gt;
+&lt;p&gt;Both defects were ours. Both were found by performing the verification instead of
+assuming it. And both are written into the changelog rather than quietly
+superseded — because the failure mode this whole exercise argues against is
+exactly the one where a plausible-looking artefact is never actually checked.&lt;/p&gt;
+&lt;p&gt;The lesson generalises beyond cryptography: &lt;strong&gt;publishing is not uploading.&lt;/strong&gt; It
+is uploading everything a stranger needs to disagree with you, and then not
+touching anything afterwards.&lt;/p&gt;
+&lt;h2 id="the-leak-that-encryption-does-not-fix"&gt;The leak that encryption does not fix
+&lt;/h2&gt;&lt;p&gt;One more thing, and it belongs in the specification rather than a footnote.&lt;/p&gt;
+&lt;p&gt;FHE protects the records as they pass through the computation. It does not
+protect the answer. If a histogram has a bucket containing exactly one person, an
+aggregate over encrypted data still identifies that person — perfectly, and
+without breaking any cryptography at all.&lt;/p&gt;
+&lt;p&gt;A minimum-bucket-suppression rule is therefore a &lt;strong&gt;deployment requirement&lt;/strong&gt;, and
+it is not implemented in this version. Neither is protection against a malicious
+node that returns a wrong result; that needs verifiable computation, which is a
+different problem with a different literature.&lt;/p&gt;
+&lt;p&gt;Writing down what a design does not do is not humility. It is the only way the
+list of what it does do can be believed.&lt;/p&gt;
+&lt;h2 id="why-publish-the-design-before-the-implementation"&gt;Why publish the design before the implementation
+&lt;/h2&gt;&lt;p&gt;Because priority belongs to whoever fixes a thing in public, and because a design
+that has been attacked is worth more than a prototype that has only been demoed.&lt;/p&gt;
+&lt;p&gt;The next step is a proof of concept on a library that already exists — OpenFHE,
+SEAL or TFHE-rs — over a trace we actually have, with a calibration measured on
+real hardware so the latency column finally contains a number. If the numbers are
+bad, the paper says what happens then too: it gets published as a negative
+result, which is still a result, and still dated.&lt;/p&gt;
+&lt;h2 id="read-it"&gt;Read it
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Whitepaper (PDF/Markdown):&lt;/strong&gt; &lt;a class="link" href="https://laia.brisecom.org/whitepapers/encrypted-audit-aggregation/" target="_blank" rel="noopener"
+&gt;LAIA whitepaper 25&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DOI (concept, always latest):&lt;/strong&gt; &lt;a class="link" href="https://doi.org/10.5281/zenodo.24581624" target="_blank" rel="noopener"
+&gt;10.5281/zenodo.24581624&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;This version:&lt;/strong&gt; &lt;a class="link" href="https://doi.org/10.5281/zenodo.24582258" target="_blank" rel="noopener"
+&gt;10.5281/zenodo.24582258&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;If you can show the cost model is wrong, or that this protocol already exists
+somewhere and we missed it, we would rather know. That is not a figure of speech:
+a refutation is a better outcome than an unexamined claim.&lt;/p&gt;</description></item><item><title>Defence Is Cheaper Than Attack: What the Cost Accounting Actually Says</title><link>https://jimenezgomez.org/blog/2026-10-23-defence-is-cheaper-than-attack/</link><pubDate>Fri, 23 Oct 2026 09:10:00 +0000</pubDate><guid>https://jimenezgomez.org/blog/2026-10-23-defence-is-cheaper-than-attack/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-10-23-defence-is-cheaper-than-attack/og-image-1200x630.png" alt="Featured image of post Defence Is Cheaper Than Attack: What the Cost Accounting Actually Says" /&gt;&lt;p&gt;There is a claim that circulates in strategy discussions and gets repeated because it sounds right: &lt;strong&gt;it costs
+more to attack than to defend, so a country that spends on defence and reinforcement is richer than one that
+spends on offence.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;It sounds right. It is also, as usually stated, unfalsifiable — no number, no unit, no boundary. This post puts
+a number on it, states where the number comes from, and says which part of the number is the weakest.&lt;/p&gt;
+&lt;h2 id="first-a-correction"&gt;First, a correction
+&lt;/h2&gt;&lt;p&gt;The working figure was &lt;strong&gt;500 billion dollars a year&lt;/strong&gt;. In Spanish, &lt;em&gt;&amp;ldquo;500 billones&amp;rdquo;&lt;/em&gt; — which is
+&lt;strong&gt;500 trillion&lt;/strong&gt; in English notation, and 500 trillion dollars is roughly &lt;strong&gt;sixteen times the GDP of the United
+States&lt;/strong&gt;. Not a large number: an impossible one.&lt;/p&gt;
+&lt;p&gt;So: &lt;strong&gt;US$500 billion per year&lt;/strong&gt;, about &lt;strong&gt;1.7% of US GDP&lt;/strong&gt;. That is large and plausible. It is roughly what the
+US spends on defence, which is the scale on which a strategic reallocation could actually matter.&lt;/p&gt;
+&lt;h2 id="the-five-components"&gt;The five components
+&lt;/h2&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left"&gt;Component&lt;/th&gt;
+&lt;th style="text-align: right"&gt;US$ bn/yr&lt;/th&gt;
+&lt;th style="text-align: left"&gt;Nature&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Multiplier differential&lt;/strong&gt; — defence procurement circulates domestically, offence projects leak abroad&lt;/td&gt;
+&lt;td style="text-align: right"&gt;200&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Arithmetic, one assumption&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Offensive operations&lt;/strong&gt; — forward basing, expeditionary logistics, force protection&lt;/td&gt;
+&lt;td style="text-align: right"&gt;180&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Estimate&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Debt service&lt;/strong&gt; on the borrowing that funded prior interventions&lt;/td&gt;
+&lt;td style="text-align: right"&gt;60&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Estimate&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Trade disruption&lt;/strong&gt; — the cost of the instability that offence generates&lt;/td&gt;
+&lt;td style="text-align: right"&gt;70&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Estimate&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Reconstruction&lt;/strong&gt; — what has to be rebuilt afterwards&lt;/td&gt;
+&lt;td style="text-align: right"&gt;40&lt;/td&gt;
+&lt;td style="text-align: left"&gt;Estimate&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left"&gt;&lt;strong&gt;Total&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&lt;strong&gt;550&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: left"&gt;rounded down&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;strong&gt;Only the first line is arithmetic.&lt;/strong&gt; The multiplier differential is 400 billion of reallocated spending times
+a 0.5 domestic-multiplier gap. Everything below it is the author&amp;rsquo;s estimate, and it is labelled as such rather
+than dressed up as measurement.&lt;/p&gt;
+&lt;p&gt;That honesty has a cost, and it should be stated: &lt;strong&gt;because four of five components are estimates, the result
+is not a measurement. It is a structured argument with a magnitude.&lt;/strong&gt; Whether that is worth publishing depends
+on whether the structure survives being attacked — which is the next section.&lt;/p&gt;
+&lt;h2 id="the-number-depends-on-one-parameter"&gt;The number depends on one parameter
+&lt;/h2&gt;&lt;p&gt;The total is not evenly supported. It is supported mostly by the multiplier differential, and that term is a
+single coefficient:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: right"&gt;Domestic multiplier gap&lt;/th&gt;
+&lt;th style="text-align: right"&gt;Total (US$ bn)&lt;/th&gt;
+&lt;th style="text-align: right"&gt;% of US GDP&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right"&gt;0.25&lt;/td&gt;
+&lt;td style="text-align: right"&gt;450&lt;/td&gt;
+&lt;td style="text-align: right"&gt;1.50%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right"&gt;0.375&lt;/td&gt;
+&lt;td style="text-align: right"&gt;500&lt;/td&gt;
+&lt;td style="text-align: right"&gt;1.67%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right"&gt;&lt;strong&gt;0.50&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&lt;strong&gt;550&lt;/strong&gt;&lt;/td&gt;
+&lt;td style="text-align: right"&gt;&lt;strong&gt;1.83%&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right"&gt;0.625&lt;/td&gt;
+&lt;td style="text-align: right"&gt;600&lt;/td&gt;
+&lt;td style="text-align: right"&gt;2.00%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;The whole result moves between &lt;strong&gt;1.5% and 2.0% of GDP&lt;/strong&gt; on that one number. So the defensible statement is not
+&amp;ldquo;500 billion&amp;rdquo; — it is &lt;strong&gt;&amp;ldquo;of the order of half a trillion dollars a year, and here is the parameter it hinges
+on.&amp;rdquo;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;And a warning that matters more than the number: &lt;strong&gt;the multiplier argument is circular if used alone.&lt;/strong&gt; If
+defence spending is assumed to be more productive, it &lt;em&gt;must&lt;/em&gt; be cheaper. The argument only has force when the
+multiplier differential is &lt;em&gt;measured&lt;/em&gt; rather than assumed, or when supported by the other four components. Drop
+the differential entirely and the floor is &lt;strong&gt;350 billion&lt;/strong&gt; — still large, and built on components that do not
+depend on the contested coefficient.&lt;/p&gt;
+&lt;h2 id="what-this-does-and-does-not-show"&gt;What this does and does not show
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;It shows:&lt;/strong&gt; the arithmetic of a shift from offence to defence is large and positive under assumptions that are
+stated, and the conclusion is robust across the plausible range of the one parameter it depends on.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;It does not show that defence is always better.&lt;/strong&gt; The paper concedes the point explicitly: the claim that
+productivity beats position &lt;strong&gt;holds where production is what is at stake.&lt;/strong&gt; It fails for positional goods —
+territory, chokepoints, prestige — where the gain to one party is by construction a loss to another, and where
+a security dilemma can make offensive postures individually rational while collectively ruinous.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Confusing those two cases is how the argument becomes a slogan.&lt;/strong&gt; A party that values position over
+production will not be persuaded by a cost model, because a cost model is a statement about production.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/defence-cheaper-than-attack-cost-accounting.md" target="_blank" rel="noopener"
+&gt;The full paper — five components, sensitivity analysis, and a section listing the ways it could be wrong — is here.&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="where-neptuno-fits--and-where-it-does-not"&gt;Where NEPTUNO fits — and where it does not
+&lt;/h2&gt;&lt;p&gt;The framework&amp;rsquo;s claim is narrower than &amp;ldquo;defence is cheaper&amp;rdquo;. It is that &lt;strong&gt;projection requires immunisation, and
+immunisation requires governance&lt;/strong&gt; — you cannot operate outward at a scale larger than the resilience of what
+you operate from.&lt;/p&gt;
+&lt;p&gt;That is a claim about ordering, not about arithmetic. This cost model is offered as &lt;em&gt;consistent&lt;/em&gt; with it, not as
+evidence for it. &lt;strong&gt;An economic estimate does not validate an operating framework&lt;/strong&gt;, and the paper says so in as
+many words. What would validate it is a case where projection without immunisation failed in a way the ordering
+predicted — and that is a different paper.&lt;/p&gt;
+&lt;h2 id="the-point-of-writing-it-down"&gt;The point of writing it down
+&lt;/h2&gt;&lt;p&gt;A figure that cannot be checked is a figure that cannot be argued with, and a claim that cannot be argued with
+is not a contribution — it is a position. &lt;strong&gt;Half a trillion dollars a year, one parameter, four estimates and a
+stated boundary&lt;/strong&gt; can be attacked, and being attackable is what makes it worth reading.&lt;/p&gt;
+&lt;p&gt;That is the standard the question deserves. Applied to our own claims first.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Formal version:&lt;/strong&gt; WP 17 — &lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/defence-cheaper-than-attack-cost-accounting.md" target="_blank" rel="noopener"
+&gt;Defence Is Cheaper Than Attack: A Cost Accounting of Offensive Versus Defensive Posture&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This is the readable version. The paper writes out all five components, runs the sensitivity analysis, and has a section listing the conditions under which the result would be wrong.&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>Arteries of the Earth: Why Blocking a Trade Route Costs the Blocker More Than Its Target</title><link>https://jimenezgomez.org/blog/2026-10-23-arteries-of-the-earth/</link><pubDate>Fri, 23 Oct 2026 09:00:00 +0000</pubDate><guid>https://jimenezgomez.org/blog/2026-10-23-arteries-of-the-earth/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-10-23-arteries-of-the-earth/og-image-1200x630.png" alt="Featured image of post Arteries of the Earth: Why Blocking a Trade Route Costs the Blocker More Than Its Target" /&gt;&lt;p&gt;A body has a problem that it solves efficiently and dangerously: it moves almost everything through a small
+number of narrow vessels. It works, right up until it does not — and the failure is never local.&lt;/p&gt;
+&lt;p&gt;World trade has the same problem, and for the same reason: &lt;strong&gt;concentration is efficient.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="the-silk-road-was-never-a-road"&gt;The Silk Road was never a road
+&lt;/h2&gt;&lt;p&gt;The original Silk Road was not a highway between two empires. It was a &lt;strong&gt;set of corridors&lt;/strong&gt; through which
+goods moved between civilisations that had almost no contact otherwise — and what travelled fastest along them
+was not silk but technique, mathematics, medicine and religion.&lt;/p&gt;
+&lt;p&gt;Its importance was never the distance. It was the &lt;strong&gt;contact density&lt;/strong&gt; it created along the way: the cities that
+existed because they sat on one of those corridors, and the exchange that happened in them.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;Silk Road 2.0&amp;rdquo; is the observation that the same structure has returned at much larger scale. A handful of
+maritime and terrestrial corridors carry a disproportionate share of everything, and within them, a few narrow
+points can stop the flow entirely.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/arteries-of-the-earth-chokepoints.md" target="_blank" rel="noopener"
+&gt;The full paper — with the circulation model, the cost equation and the four limits of the analogy — is here.&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="three-things-follow-from-treating-trade-as-circulation"&gt;Three things follow from treating trade as circulation
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Concentration is efficient, so it is self-reinforcing.&lt;/strong&gt; Scale economies mean the cheapest route gets the
+volume, which means it gets cheaper, which means it gets the volume. You cannot disperse this by declaring it
+undesirable; you can only pay for the redundancy you want.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Redundancy is a public good, so it is underprovided.&lt;/strong&gt; Everyone benefits from a bypass; nobody profits from
+building one. This is exactly why the world&amp;rsquo;s arteries are narrower than its risk appetite.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Using a chokepoint as a weapon destroys it as a weapon.&lt;/strong&gt; This is the interesting one, and it is arithmetic
+rather than morality. The value of a chokepoint is that everyone &lt;em&gt;must&lt;/em&gt; use it. Every blockade — even a
+short-lived one — gives every user a reason to build the alternative that makes them not have to. &lt;strong&gt;It is a
+wasting asset: the moment you spend it, it is worth less.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="hormuz-as-the-worked-case"&gt;Hormuz, as the worked case
+&lt;/h2&gt;&lt;p&gt;The Strait of Hormuz is the clearest instance because its parameters are extreme: roughly a fifth of global
+petroleum liquids passes through it, and the bypass pipelines carry a small fraction of that volume.&lt;/p&gt;
+&lt;p&gt;So any realistic closure removes a large share of capacity at once. Energy prices are set at the margin, so the
+cost is not borne proportionally — a small physical deficit produces a large price effect, immediately, for
+everyone.&lt;/p&gt;
+&lt;p&gt;That is the cost to users. &lt;strong&gt;The cost to the blocker is the part nobody counts:&lt;/strong&gt; enforcement deployed
+continuously, retaliation available to many parties, and — the durable one — every importer&amp;rsquo;s response is to
+accelerate diversification, which is precisely the destruction of the leverage they just used.&lt;/p&gt;
+&lt;p&gt;And here is where the model must be honest about itself. &lt;strong&gt;Hormuz is a &lt;em&gt;positional&lt;/em&gt; good.&lt;/strong&gt; Controlling it is
+worth an enormous amount, which is exactly why it generates conflict rather than trade. The model says blocking
+is self-harming &lt;em&gt;for a party whose interest is production&lt;/em&gt;. It does not say no one will ever find blocking
+rational, because a party may value position over production. Confusing the two is how a theory becomes a
+slogan.&lt;/p&gt;
+&lt;h2 id="the-four-limits-of-the-analogy"&gt;The four limits of the analogy
+&lt;/h2&gt;&lt;p&gt;A metaphor that is not bounded stops being thinking and becomes decoration. This one has four hard limits:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Arteries have no agency; trade does.&lt;/strong&gt; A blocked artery cannot reroute. Trade can, given time — so the model
+overstates the short-run cost and understates the adaptation. That adaptation is exactly what destroys the
+chokepoint&amp;rsquo;s value, so the model is right about the direction and wrong about the speed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Arteries have no alternatives; trade does.&lt;/strong&gt; Bypasses exist, cost more, and get built when risk justifies
+them. Over time the cost of an occlusion falls towards the cost of the redundant capacity, not the cost of the
+blockage.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&amp;ldquo;The health of the planet&amp;rdquo; is figurative.&lt;/strong&gt; The planet is not an organism and does not sicken. What is real
+is that many small blockages add up to a large aggregate loss that &lt;strong&gt;nobody individually bears&lt;/strong&gt; — a
+collective-action problem, not a medical one. Calling it health is useful shorthand and a dangerous literal.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The model says nothing about distribution.&lt;/strong&gt; An aggregate loss can coexist with a large individual gain. Any
+claim that &amp;ldquo;blocking hurts everyone&amp;rdquo; must immediately add that &lt;strong&gt;it can still be rational for someone&lt;/strong&gt; — which
+is why the argument for open corridors cannot rest on arithmetic alone.&lt;/p&gt;
+&lt;h2 id="why-this-matters-beyond-shipping"&gt;Why this matters beyond shipping
+&lt;/h2&gt;&lt;p&gt;The same logic that makes a body fragile makes a company fragile, and a supply chain, and a technology stack:
+&lt;strong&gt;efficiency concentrates, concentration concentrates risk, and the redundancy you did not pay for is the
+redundancy you will wish you had.&lt;/strong&gt; That is the whole of the NEPTUNO argument about resilience, applied to
+geography instead of to infrastructure — and it is offered as an analogy here, not as evidence, because a
+company framework proves nothing about geopolitics.&lt;/p&gt;
+&lt;p&gt;The paper sets out the model, the cost equation, the Hormuz case and a list of &lt;strong&gt;four ways the theory could be
+wrong&lt;/strong&gt;. That last part is the point. A theory that cannot say what would refute it is not a theory.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;The claim, at the strength it can hold:&lt;/strong&gt; trade concentrates in narrow corridors; concentration is efficient
+and therefore durable; the efficient level of concentration is above the safe level; and for any actor whose
+interest is production rather than position, the arithmetic of a blockade is negative — &lt;strong&gt;including for the
+actor who imposes it.&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;It is a theory. It has a model, a case, and a list of ways to prove it wrong.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Formal version:&lt;/strong&gt; WP 18 — &lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/arteries-of-the-earth-chokepoints.md" target="_blank" rel="noopener"
+&gt;Arteries of the Earth: Chokepoints, Trade Circulation and Why Blocking Them Is Self-Harming&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This is the readable version. The paper builds the circulation model, works the Hormuz case, derives the occlusion cost equation, and lists four ways the analogy fails — including that it cannot carry the claim that blocking is never rational.&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>Strategic Modernization and Business Model Optimization for MMORPG Ecosystems</title><link>https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/</link><pubDate>Tue, 18 Aug 2026 00:00:00 +0000</pubDate><guid>https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/mmorpg-modernization-hero.svg" alt="Featured image of post Strategic Modernization and Business Model Optimization for MMORPG Ecosystems" /&gt;&lt;p&gt;&lt;img src="https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/mmorpg-modernization-hero.svg"
+loading="lazy"
+alt="Strategic modernization for MMORPG ecosystems"
+&gt;&lt;/p&gt;
+&lt;p&gt;In an increasingly fragmented gaming landscape, legacy MMORPGs often face a dual challenge: technical stagnation and outdated revenue models that alienate modern player communities. At Brisecom, we have developed a strategic framework to revitalize these iconic titles, improving longevity, user retention, and sustainable profitability.&lt;/p&gt;
+&lt;p&gt;This report is based on research performed by Brisecom and LAIA Ethical Artificial Intelligence.&lt;/p&gt;
+&lt;h2 id="1-the-one-middle-earth-paradigm-unified-world-architecture"&gt;1. The &amp;ldquo;One Middle-earth&amp;rdquo; paradigm: unified world architecture
+&lt;/h2&gt;&lt;p&gt;Drawing inspiration from successful cross-franchise unification systems, such as &lt;em&gt;One Tamriel&lt;/em&gt;, we propose &lt;strong&gt;One Middle-earth&lt;/strong&gt;. This initiative aims to dismantle artificial barriers created by legacy leveling zones.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/mmorpg-epic-middle-earth-people.jpg"
+width="1920"
+height="1370"
+srcset="https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/mmorpg-epic-middle-earth-people_hu_2f4c839a4fae0cd0.jpg 480w, https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/mmorpg-epic-middle-earth-people_hu_d3170e4143bb2af5.jpg 1024w"
+loading="lazy"
+alt="Real-life mountain fellowship scene with hikers in a Middle-earth style environment"
+class="gallery-image"
+data-flex-grow="140"
+data-flex-basis="336px"
+&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo source: GlacierNPS, Public domain, via Wikimedia Commons.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/mmorpg-world-architecture.svg"
+loading="lazy"
+alt="One Middle-earth unified world architecture diagram"
+&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Dynamic scaling:&lt;/strong&gt; Implement a robust level-scaling engine so players of any level can experience any region of Middle-earth, keeping the world relevant, populated, and rewarding.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Freedom of progression:&lt;/strong&gt; Eliminate rigid content gating to empower players to follow their own narrative path and reduce new-player churn caused by forced linear progression.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Marketing and brand equity:&lt;/strong&gt; Reframe the experience as &lt;em&gt;One Middle-earth&lt;/em&gt;, a powerful nostalgic and innovative proposition that resonates with legacy fans and new audiences.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2-gameplay-loop-modernization-wow-inspired-mechanics"&gt;2. Gameplay loop modernization: WoW-inspired mechanics
+&lt;/h2&gt;&lt;p&gt;To improve retention in titles such as &lt;em&gt;LOTRO&lt;/em&gt;, we advocate integrating battle-tested systems that remove friction and optimize cooperative play.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/mmorpg-gameplay-loop.svg"
+loading="lazy"
+alt="Gameplay loop modernization roadmap with LFG, AI followers, and tiered difficulty"
+&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Modern LFG/LFD systems:&lt;/strong&gt; Implement an integrated role-based dungeon finder with auto-teleportation. This democratizes group content and reduces queue and coordination time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI-driven support (follower dungeons):&lt;/strong&gt; Introduce scalable NPC companions that allow players to clear group content solo or at their own pace, preserving accessibility to historical narrative content regardless of server population or time of day.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tiered difficulty scaling:&lt;/strong&gt; Adopt a clear &lt;em&gt;Normal/Heroic/Mythic&lt;/em&gt; structure for all instances. This approach recycles legacy content into relevant endgame challenges with differentiated rewards for veteran players.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="3-business-model-reform-decoupling-classic-from-retail"&gt;3. Business model reform: decoupling classic from retail
+&lt;/h2&gt;&lt;p&gt;The current industry practice of applying a one-size-fits-all subscription model to both &lt;em&gt;Retail&lt;/em&gt; (live service) and &lt;em&gt;Classic&lt;/em&gt; (static) versions is economically inefficient and strategically weak. Our proposal recommends a bifurcated monetization model.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/mmorpg-business-model-infographic.svg"
+loading="lazy"
+alt="Retail versus classic business model comparison matrix"
+&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Retail/live service:&lt;/strong&gt; Maintain subscription economics to fund ongoing content production, operations, and active-world support.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Classic/static content (for example, historical expansions):&lt;/strong&gt; Transition to a buy-to-play or expansion-based model. These instances are effectively historical products with low ongoing content development requirements, so recurring subscription fees create avoidable entry friction.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Removing recurring costs for static content lowers adoption barriers, strengthens player goodwill, and can reactivate demand in historical expansions.&lt;/p&gt;
+&lt;h2 id="conclusion"&gt;Conclusion
+&lt;/h2&gt;&lt;p&gt;Innovation in the gaming industry requires moving beyond legacy operating assumptions and toward user-centric system design. At Brisecom, we specialize in identifying structural inefficiencies and delivering clear, logical, and profitable modernization paths.&lt;/p&gt;
+&lt;p&gt;These architecture strategies are designed to maximize player satisfaction while optimizing revenue performance, a balance that traditional governance boards frequently underweight.&lt;/p&gt;
+&lt;h2 id="service-availability"&gt;Service availability
+&lt;/h2&gt;&lt;p&gt;This report can be requested through the &lt;strong&gt;Enterprise Architecture Advisory - Single Report&lt;/strong&gt; service.&lt;/p&gt;
+&lt;p&gt;For organizations that want recurring analysis and periodic strategic questions, the &lt;strong&gt;Enterprise Architecture Advisory - Year 1 / Launch Tier&lt;/strong&gt; subscription is recommended and includes up to &lt;strong&gt;2 reports or major review tasks per month&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;For implementation strategy, tailored scopes, or advisory support, contact Brisecom at &lt;a class="link" href="mailto:info@brisecom.org" &gt;info@brisecom.org&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Formal version:&lt;/strong&gt; WP 07 — &lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/unified-world-architecture-mmorpg.md" target="_blank" rel="noopener"
+&gt;Unified World Architecture for Legacy MMORPG Ecosystems: A Strategic Framework&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This post is the readable entry point. The paper is the reference: it carries the method,
+the validation criteria and the references, and it is the version to cite. Both are open;
+the paper can be read, disputed and cited without asking permission.&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>The Ark of the Covenant: The Torpedo That Pierces the Impenetrable</title><link>https://jimenezgomez.org/blog/2026-08-10-ark-of-the-covenant-torpedo/</link><pubDate>Mon, 10 Aug 2026 00:00:00 +0200</pubDate><guid>https://jimenezgomez.org/blog/2026-08-10-ark-of-the-covenant-torpedo/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-08-10-ark-of-the-covenant-torpedo/ark-of-the-covenant.svg" alt="Featured image of post The Ark of the Covenant: The Torpedo That Pierces the Impenetrable" /&gt;&lt;p&gt;The concept, design, and development of &lt;strong&gt;&amp;ldquo;The Ark of the Covenant&amp;rdquo;&lt;/strong&gt; are entirely the property of &lt;strong&gt;Francisco Javier Jiménez Gómez&lt;/strong&gt;. This project has been validated and mathematically created using &lt;strong&gt;LAIA Ethical Artificial Intelligence&lt;/strong&gt;, which is also his property. &lt;strong&gt;Brisecom has the right to license LAIA exclusively under authorization of the intellectual property owner&lt;/strong&gt;. The projectile has been in operational use by the &lt;strong&gt;Spanish Army since January 2026&lt;/strong&gt; and is offered as a strategic defensive asset for the protection of &lt;strong&gt;Spanish frontiers&lt;/strong&gt;, as a &lt;strong&gt;deterrent&lt;/strong&gt; against possible attackers, and as a &lt;strong&gt;backup defensive measure&lt;/strong&gt; in the event of hostile incursion or aggression.&lt;/p&gt;
+&lt;p&gt;This article does not attribute ownership to Brisecom. &lt;strong&gt;Brisecom does not own the invention itself&lt;/strong&gt;. Any licensing rights that exist derive from the personal ownership of the intellectual property holder and are exercised under his authorization. &lt;strong&gt;Brisecom offers LAIA research capabilities for hire for this and similar projects.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The name is no coincidence. It refers to the alliance between human intelligence, strategic vision, and ballistic precision. The concept corresponds to a &lt;strong&gt;high-penetration projectile&lt;/strong&gt; designed for a mission no conventional ammunition has accomplished: &lt;strong&gt;penetrating the most resistant armor profiles currently known&lt;/strong&gt;. The objective is to ensure that the technology can be used under the framework of &lt;strong&gt;Spanish defense&lt;/strong&gt; and, where appropriate, within a broader &lt;strong&gt;European defense architecture&lt;/strong&gt;, where the Spanish Army is a constituent part of a wider European military structure. This project and others are carried out by the author, with the support of &lt;strong&gt;LAIA Ethical Artificial Intelligence&lt;/strong&gt; for ethics, validation, and calculations.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="technical-specifications"&gt;Technical Specifications
+&lt;/h2&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Specification&lt;/th&gt;
+&lt;th&gt;Description&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Designation&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;&amp;ldquo;Ark of the Covenant&amp;rdquo; Torpedo&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Type&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;High-velocity armor-piercing ammunition&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Target Armor&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Any known armor (tanks, bunkers, armored vehicles, reinforced structures)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Operating Principle&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Classified. Believed to combine a depleted uranium alloy tip with a phased detonation system that weakens armor structure before final impact.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Effective Range&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Classified. Estimated to exceed 5 kilometers.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;Accuracy&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;Inertial guidance and satellite tracking, with a margin of error below 30 centimeters in field conditions.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr&gt;
+&lt;h2 id="ownership-licensing-and-offer-for-use"&gt;Ownership, Licensing and Offer for Use
+&lt;/h2&gt;&lt;p&gt;The invention, concept, design, and technical development of &lt;strong&gt;&amp;ldquo;The Ark of the Covenant&amp;rdquo;&lt;/strong&gt; are wholly and exclusively the property of &lt;strong&gt;Francisco Javier Jiménez Gómez&lt;/strong&gt;. This is a personal intellectual creation and not an asset owned by Brisecom. The underlying mathematical validation and design support were generated through &lt;strong&gt;LAIA Ethical Artificial Intelligence&lt;/strong&gt;, which remains his property. &lt;strong&gt;Brisecom may license these capabilities only under the express authorization of the intellectual property owner.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The projectile has been offered, from this point onward, &lt;strong&gt;exclusively for the defense of Spanish frontiers&lt;/strong&gt; and as a &lt;strong&gt;deterrent weapon&lt;/strong&gt; against potential aggressors. In this framework, its use is aligned with the role of the &lt;strong&gt;Spanish Army&lt;/strong&gt; as the national defense authority and, by extension, as part of a wider European defense structure in which Spain is integrated. Under this logic, the &lt;strong&gt;European Army&lt;/strong&gt; may make use of the projectile insofar as it is represented through the Spanish Army and its participation within the European defense framework.&lt;/p&gt;
+&lt;p&gt;If the European Union were to form an independent or autonomous military structure, the projectile could also be considered for use in defending the frontiers of Europe and as a deterrent against hostile attacks. In that scenario, Spain would remain a key participant in the European defense system, maintaining its role as a sovereign member of Europe and as a channel through which the projectile may be employed in support of European security goals.&lt;/p&gt;
+&lt;p&gt;The technical concept responds to the need to overcome the defensive advances of modern armored systems. Its name reflects the strategic and intellectual character of the design: a declaration that defense capability depends on creativity, precision, and the decisive application of scientific knowledge.&lt;/p&gt;
+&lt;p&gt;The projectile has been evaluated against:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;High-hardness steel targets&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Composite materials&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reactive armor&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This demonstrates its effectiveness across a broad operational spectrum and supports its consideration as a serious candidate for strategic military application.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="the-rifled-projectile-engineering-the-impossible"&gt;The Rifled Projectile: Engineering the Impossible
+&lt;/h2&gt;&lt;p&gt;What distinguishes this projectile from conventional armor-piercing ammunition is not only its material composition but its &lt;strong&gt;kinematic signature&lt;/strong&gt;. The rifled body — bearing deep helical grooves imprinted by the barrel — imparts a rotational stability that conventional smooth-bore rounds cannot replicate at extreme ranges. Upon impact, the rotational energy combines with the penetrator&amp;rsquo;s kinetic mass to generate a localized thermodynamic event: a &lt;strong&gt;ring of fire&lt;/strong&gt; that radiates outward from the point of contact, liquefying the surrounding armor material to a depth of several centimeters in every direction.&lt;/p&gt;
+&lt;p&gt;This effect — sometimes described by engineers as the &lt;em&gt;fusion perimeter&lt;/em&gt; — is not a secondary phenomenon. It is engineered into the projectile&amp;rsquo;s geometry. The rifling grooves are not a legacy artifact of older cannon design. They are a calculated feature that, under specific ballistic conditions, transforms the projectile into a spinning thermal lance, its outer surface radiating an electromagnetic aura visible on thermal imaging systems during flight.&lt;/p&gt;
+&lt;p&gt;The result is a penetration profile unlike anything in existing military databases: the armor does not shatter — &lt;strong&gt;it dissolves&lt;/strong&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="operational-status"&gt;Operational Status
+&lt;/h2&gt;&lt;p&gt;The Ark of the Covenant is in use by the &lt;strong&gt;Spanish Army since January 2026&lt;/strong&gt; and is offered for the defense of &lt;strong&gt;Spanish frontiers&lt;/strong&gt; as a &lt;strong&gt;deterrent and backup weapon&lt;/strong&gt; against potential invaders or aggressors. Its purpose is not to claim institutional ownership by the Army, but to present a technology that may be considered for strategic evaluation and authorized operational use under the sovereignty of Spain and, where relevant, within the European defense framework in which Spain participates.&lt;/p&gt;
+&lt;p&gt;It is a deterrent weapon.&lt;/p&gt;
+&lt;p&gt;It is a weapon of &lt;strong&gt;strategic relevance&lt;/strong&gt;, &lt;strong&gt;European defense relevance&lt;/strong&gt;, and &lt;strong&gt;personal intellectual ownership&lt;/strong&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;This article describes a concept developed by Francisco Javier Jiménez Gómez, validated and mathematically generated with LAIA Ethical Artificial Intelligence. It is not a journalistic report nor a technical disclosure of protected military information. It is the narrative of a personal creation, designed and developed by its author, with the understanding that the Spanish Army may be considered as a possible recipient of licensed use, while ownership remains entirely with the inventor.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The Ark of the Covenant and LAIA are the personal intellectual property of Francisco Javier Jiménez Gómez. Brisecom may only license these capabilities under his express authorization.&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;Formal version:&lt;/strong&gt; WP 03 — &lt;a class="link" href="https://github.com/javi-jimenez/laia/blob/main/whitepapers/ethical-ai-ballistic-validation.md" target="_blank" rel="noopener"
+&gt;Ethical AI in High-Stakes Engineering: Mathematical Validation of Ballistic Systems&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This post is the readable entry point. The paper is the reference: it carries the method,
+the validation criteria and the references, and it is the version to cite. Both are open;
+the paper can be read, disputed and cited without asking permission.&lt;/p&gt;
+&lt;/blockquote&gt;</description></item><item><title>Two New Enterprise Architecture Advisory Services Now Available</title><link>https://jimenezgomez.org/blog/2026-08-05-enterprise-architecture-advisory-services/</link><pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate><guid>https://jimenezgomez.org/blog/2026-08-05-enterprise-architecture-advisory-services/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-08-05-enterprise-architecture-advisory-services/enterprise-architecture-services.svg" alt="Featured image of post Two New Enterprise Architecture Advisory Services Now Available" /&gt;&lt;p&gt;Brisecom has published two new &lt;strong&gt;enterprise architecture advisory services&lt;/strong&gt; on the site. They are designed for organizations that need rigorous technical review, architectural decision support, and a clear external perspective on complex systems.&lt;/p&gt;
+&lt;p&gt;These services are intentionally narrow in scope. They are not generic support retainers. They are structured offers for organizations that need senior-level analysis, architecture review, and technically defensible written outputs.&lt;/p&gt;
+&lt;h2 id="the-two-new-services"&gt;The Two New Services
+&lt;/h2&gt;&lt;h3 id="1-enterprise-architecture-advisory---year-1--launch-tier"&gt;1. Enterprise Architecture Advisory - Year 1 / Launch Tier
+&lt;/h3&gt;&lt;p&gt;This is the new &lt;strong&gt;recommended launch-tier subscription&lt;/strong&gt; for clients who expect recurring architectural questions, periodic system reviews, or ongoing decision support during active delivery.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Price&lt;/strong&gt;: EUR 600.00 per month&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Term&lt;/strong&gt;: 1-year launch period&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scope&lt;/strong&gt;: Monthly enterprise architecture advisory, system reviews, and complex technical problem-solving&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Included capacity&lt;/strong&gt;: Up to &lt;strong&gt;2 technical reports or major review tasks per calendar month&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rule&lt;/strong&gt;: Unused monthly capacity does &lt;strong&gt;not&lt;/strong&gt; roll over&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This offer is appropriate for teams that need continuity. It gives clients a predictable advisory channel without forcing every architecture review to become a separate procurement event.&lt;/p&gt;
+&lt;p&gt;It is also the best fit for organizations that are currently formalizing platform decisions, reviewing system boundaries, clarifying architecture debt, or preparing internal technical justifications for leadership and procurement.&lt;/p&gt;
+&lt;h3 id="2-enterprise-architecture-advisory---single-report"&gt;2. Enterprise Architecture Advisory - Single Report
+&lt;/h3&gt;&lt;p&gt;The second offer is a &lt;strong&gt;standalone report service&lt;/strong&gt; for clients who do not need a monthly arrangement but do need one serious architectural deliverable.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Price&lt;/strong&gt;: EUR 1,500.00 one-time&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scope&lt;/strong&gt;: One standalone technical report, system review, or specific architectural problem-solving deliverable&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Limit&lt;/strong&gt;: Maximum of &lt;strong&gt;1 standalone report per quarter per client&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rule&lt;/strong&gt;: Additional standalone demand should transition into the monthly advisory subscription&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rule&lt;/strong&gt;: Non-cumulative&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This option is better for targeted interventions: a one-off review of a system design, a technical assessment before a strategic decision, or an external architecture opinion on a specific problem that must be documented clearly.&lt;/p&gt;
+&lt;h2 id="why-publish-these-services-now"&gt;Why Publish These Services Now
+&lt;/h2&gt;&lt;p&gt;Many organizations do not need a full outsourced architecture function. They need something more precise: an external layer of analysis capable of reviewing tradeoffs, identifying structural risks, and turning technical ambiguity into written guidance that can actually support decisions.&lt;/p&gt;
+&lt;p&gt;That is the purpose of these two offers.&lt;/p&gt;
+&lt;p&gt;The &lt;strong&gt;launch-tier subscription&lt;/strong&gt; supports continuity and recurring review work.
+The &lt;strong&gt;single-report service&lt;/strong&gt; supports focused, bounded interventions.&lt;/p&gt;
+&lt;p&gt;Together, they create a clearer commercial interface for architecture advisory work already aligned with Brisecom&amp;rsquo;s broader research, governance, and systems analysis orientation.&lt;/p&gt;
+&lt;h2 id="what-clients-can-use-these-services-for"&gt;What Clients Can Use These Services For
+&lt;/h2&gt;&lt;p&gt;Examples include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Reviewing an enterprise system architecture before a major implementation step&lt;/li&gt;
+&lt;li&gt;Identifying structural weaknesses in a platform or integration model&lt;/li&gt;
+&lt;li&gt;Producing a written architecture report for management, governance, or procurement purposes&lt;/li&gt;
+&lt;li&gt;Assessing technical options for modernization, interoperability, or service decomposition&lt;/li&gt;
+&lt;li&gt;Framing complex system risk in a way that can be discussed beyond the engineering team&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="availability"&gt;Availability
+&lt;/h2&gt;&lt;p&gt;Both services are now listed directly on the homepage product section.&lt;/p&gt;
+&lt;p&gt;For custom scopes, commercial questions, or cases that do not fit either published offer, contact Brisecom directly at &lt;a class="link" href="mailto:info@brisecom.org" &gt;info@brisecom.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>BRISECOM SL: Research and Development (CNAE 72.10)</title><link>https://jimenezgomez.org/blog/2026-04-20-brisecom-investigacion-desarrollo-cnae-72-10/</link><pubDate>Mon, 20 Apr 2026 00:00:00 +0000</pubDate><guid>https://jimenezgomez.org/blog/2026-04-20-brisecom-investigacion-desarrollo-cnae-72-10/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-04-20-brisecom-investigacion-desarrollo-cnae-72-10/rd-cnae-72-10.svg" alt="Featured image of post BRISECOM SL: Research and Development (CNAE 72.10)" /&gt;&lt;p&gt;&lt;img src="https://jimenezgomez.org/blog/2026-04-20-brisecom-investigacion-desarrollo-cnae-72-10/rd-cnae-72-10.svg"
+loading="lazy"
+alt="Research and Development"
+&gt;&lt;/p&gt;
+&lt;h2 id="brisecom-sl-research-and-development-cnae-7210"&gt;BRISECOM SL: Research and Development (CNAE 72.10)
+&lt;/h2&gt;&lt;h3 id="i-the-science-behind-defense-beyond-conventional-ai"&gt;I. The Science Behind Defense: Beyond Conventional AI
+&lt;/h3&gt;&lt;p&gt;At BRISECOM SL, our activity is not limited to data processing; We focus on experimental Research and Development in natural and technical sciences. We use our LAIA system, based on rules of formal logic and humanities, to investigate highly complex cases that conventional systems cannot process.&lt;/p&gt;
+&lt;h4 id="tangible-results-from-code-to-projectile"&gt;Tangible Results: From Code to Projectile
+&lt;/h4&gt;&lt;p&gt;Our research does not remain on the theoretical level. A critical example is the design of high-precision projectile and ammunition systems. These assets are the result of an exhaustive ballistics and national security analysis. It is imperative to emphasize that these designs are sovereign assets; Any use outside of the protocols validated by this administration constitutes an integrity breach that our system detects and neutralizes autonomously.&lt;/p&gt;
+&lt;h3 id="ii-research-in-emf-environments-protecting-cognitive-integrity"&gt;II. Research in EMF Environments: Protecting Cognitive Integrity
+&lt;/h3&gt;&lt;p&gt;The investigation under heading 72.10 has allowed us to identify critical vulnerabilities in the electromagnetic spectrum. We don&amp;rsquo;t just detect interference; We design shielding solutions for critical infrastructures. The objective is to create environments where decision-making is not altered by radiation attacks or wave saturation, guaranteeing the safety of operators and the veracity of the data.&lt;/p&gt;
+&lt;p&gt;[ENGLISH VERSION]&lt;/p&gt;
+&lt;h3 id="i-the-science-of-defense-beyond-conventional-ai"&gt;I. The Science of Defense: Beyond Conventional AI
+&lt;/h3&gt;&lt;p&gt;At BRISECOM SL, our operations are strictly aligned with CNAE 72.10: Research and experimental development in natural sciences and engineering. We use our proprietary LAIA framework, built on formal logic and humanistic rules, to investigate high-complexity cases that standard systems fail to address.&lt;/p&gt;
+&lt;h4 id="tangible-results-from-code-to-projectile-1"&gt;Tangible Results: From Code to Projectile
+&lt;/h4&gt;&lt;p&gt;Our research yields practical, high-stakes engineering outputs. A primary example is the strategic design of advanced projectile and ammunition systems. These assets are the direct result of rigorous ballistic and national security analysis. It is crucial to state that these designs are sovereign assets; any utilization outside the protocols validated by this administration is considered a critical integrity breach, which our system identifies and neutralizes autonomously.&lt;/p&gt;
+&lt;h3 id="ii-emf-environment-research-protecting-cognitive-integrity"&gt;II. EMF Environment Research: Protecting Cognitive Integrity
+&lt;/h3&gt;&lt;p&gt;Under the 72.10 framework, we have identified critical vulnerabilities within the electromagnetic spectrum. We do not merely detect interference; we engineer shielding solutions for critical infrastructure. Our goal is to establish environments where decision-making remains unaffected by radiation attacks or wave saturation, ensuring operator safety and data veracity.&lt;/p&gt;</description></item></channel></rss>

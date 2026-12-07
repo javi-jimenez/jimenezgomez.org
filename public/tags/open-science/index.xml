@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Open Science on Francisco Javier Jiménez Gómez</title><link>https://jimenezgomez.org/tags/open-science/</link><description>Recent content in Open Science on Francisco Javier Jiménez Gómez</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>Francisco Javier Jiménez Gómez</copyright><lastBuildDate>Fri, 27 Nov 2026 09:30:00 +0100</lastBuildDate><atom:link href="https://jimenezgomez.org/tags/open-science/index.xml" rel="self" type="application/rss+xml"/><item><title>Count What You Cannot Read: Encrypted Aggregation That Can Be Checked</title><link>https://jimenezgomez.org/blog/2026-11-27-encrypted-audit-aggregation/</link><pubDate>Fri, 27 Nov 2026 09:30:00 +0100</pubDate><guid>https://jimenezgomez.org/blog/2026-11-27-encrypted-audit-aggregation/</guid><description>&lt;img src="https://jimenezgomez.org/blog/2026-11-27-encrypted-audit-aggregation/encrypted-audit-hero.png" alt="Featured image of post Count What You Cannot Read: Encrypted Aggregation That Can Be Checked" /&gt;&lt;p&gt;There is a specific kind of stalemate in compliance work that nobody enjoys.&lt;/p&gt;
+&lt;p&gt;One party holds the evidence — an access log, an event trail, a database of
+decisions made by a system. Another party is supposed to attest to what happened:
+how many, how often, how severe. The first party will not hand over the records,
+because they identify people, clients, or employees. The second party will not
+accept a number produced by a black box, because a number you cannot verify is a
+rumour with a decimal point.&lt;/p&gt;
+&lt;p&gt;So the audit either does not happen, or it happens on data that has already been
+weakened to the point of being meaningless.&lt;/p&gt;
+&lt;h2 id="the-wrong-question-gets-asked-first"&gt;The wrong question gets asked first
+&lt;/h2&gt;&lt;p&gt;Every conversation about this ends up in the same place: &lt;em&gt;can cryptography compute
+on data without decrypting it?&lt;/em&gt; The answer has been yes since 2009, and the idea
+itself is from 1978. Fully homomorphic encryption is real, it works, and there are
+mature open libraries for it.&lt;/p&gt;
+&lt;p&gt;Which means that question is settled, and asking it is a way of not asking the
+useful one:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;For a given trail and a given query, &lt;strong&gt;how many cryptographic operations does
+the answer cost&lt;/strong&gt;, and &lt;strong&gt;can somebody else check that arithmetic&lt;/strong&gt; without
+owning an FHE stack?&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The first half decides whether a deployment is viable. The second half decides
+whether the result is worth anything in a dispute, an audit, or a procurement.&lt;/p&gt;
+&lt;p&gt;Today we published the answer to both — openly, with a DOI and a timestamp, and
+with the ugly parts left in.&lt;/p&gt;
+&lt;h2 id="what-was-published"&gt;What was published
+&lt;/h2&gt;&lt;p&gt;A specification, a pre-registered evaluation protocol, and a harness. The harness
+is about 1,400 lines of Python with no dependencies beyond the standard library,
+and 25 tests whose expected values are derived &lt;strong&gt;on paper from the specification&lt;/strong&gt;
+rather than recorded from a previous run. If the arithmetic changes, the tests
+have to be re-derived by hand, which is the point.&lt;/p&gt;
+&lt;p&gt;Four aggregates are defined over a typed trail: &lt;code&gt;count&lt;/code&gt;, &lt;code&gt;sum&lt;/code&gt;, &lt;code&gt;histogram&lt;/code&gt;, and
+&lt;code&gt;threshold_count&lt;/code&gt;, each with equality filters. For every one of them the
+specification states the number of ciphertext multiplications, additions,
+rotations and the multiplicative depth it costs, per ciphertext, given the slot
+count.&lt;/p&gt;
+&lt;p&gt;And then there is the part that matters more than the formulas:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The latency column is deliberately empty.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Without a calibration record measured on real hardware, the harness prints
+&lt;code&gt;&amp;quot;latency&amp;quot;: null&lt;/code&gt; and says so in a note. There is no default timing constant
+anywhere in the code. A benchmark whose constants were invented cannot be
+refuted, and an unrefutable benchmark is not evidence — it is decoration.&lt;/p&gt;
+&lt;h2 id="what-this-is-not"&gt;What this is not
+&lt;/h2&gt;&lt;p&gt;It is not a claim to have invented homomorphic encryption. That would be
+embarrassing to say out loud, and it would be the first thing any reviewer
+checked.&lt;/p&gt;
+&lt;p&gt;It is not a working encrypted implementation, either. The encrypted backend is a
+function that &lt;strong&gt;raises &lt;code&gt;NotImplementedError&lt;/code&gt;&lt;/strong&gt;, with a message explaining what a
+conformant implementation would have to satisfy. A stub returning a plausible
+number would have been easier to write and would have made the whole thing
+worthless.&lt;/p&gt;
+&lt;p&gt;What it is: a design and its evaluation protocol, published before the
+implementation exists, so that the design can be attacked by people who do not
+need our permission, our hardware, or an account. Six falsifiable hypotheses are
+stated in advance, along with the thresholds that would make us abandon the
+approach.&lt;/p&gt;
+&lt;h2 id="then-we-verified-our-own-archive-and-it-failed-twice"&gt;Then we verified our own archive, and it failed. Twice.
+&lt;/h2&gt;&lt;p&gt;This is the part worth reading, because it is the part that usually gets
+quietly deleted.&lt;/p&gt;
+&lt;p&gt;The deposit ships a SHA-256 manifest of every file and an RFC 3161 timestamp over
+that manifest from an external authority. The claim is simple: anybody can
+download the archive and check both, without trusting us.&lt;/p&gt;
+&lt;p&gt;We did exactly that, as a stranger would, after publishing:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Version 1.0.0 failed.&lt;/strong&gt; The files were uploaded, but the manifest and the
+timestamp were not. So the proof pointed at a file that a reader could not
+obtain. The seal was real, and the chain was broken at the last step — which is
+worse than not sealing at all, because it looks finished.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Version 1.0.1 failed too.&lt;/strong&gt; Manifest and seal were now included, but the
+publishing script rewrote the citation file &lt;em&gt;after&lt;/em&gt; sealing it. Anyone
+downloading the archive would have found a manifest whose own contents no longer
+matched the hash that had been signed.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Version 1.0.2 is the first one that verifies end to end&lt;/strong&gt; from the public record
+alone: 26 of 26 hashes match, and the timestamp verifies against the bundled
+certificate chain.&lt;/p&gt;
+&lt;p&gt;Both defects were ours. Both were found by performing the verification instead of
+assuming it. And both are written into the changelog rather than quietly
+superseded — because the failure mode this whole exercise argues against is
+exactly the one where a plausible-looking artefact is never actually checked.&lt;/p&gt;
+&lt;p&gt;The lesson generalises beyond cryptography: &lt;strong&gt;publishing is not uploading.&lt;/strong&gt; It
+is uploading everything a stranger needs to disagree with you, and then not
+touching anything afterwards.&lt;/p&gt;
+&lt;h2 id="the-leak-that-encryption-does-not-fix"&gt;The leak that encryption does not fix
+&lt;/h2&gt;&lt;p&gt;One more thing, and it belongs in the specification rather than a footnote.&lt;/p&gt;
+&lt;p&gt;FHE protects the records as they pass through the computation. It does not
+protect the answer. If a histogram has a bucket containing exactly one person, an
+aggregate over encrypted data still identifies that person — perfectly, and
+without breaking any cryptography at all.&lt;/p&gt;
+&lt;p&gt;A minimum-bucket-suppression rule is therefore a &lt;strong&gt;deployment requirement&lt;/strong&gt;, and
+it is not implemented in this version. Neither is protection against a malicious
+node that returns a wrong result; that needs verifiable computation, which is a
+different problem with a different literature.&lt;/p&gt;
+&lt;p&gt;Writing down what a design does not do is not humility. It is the only way the
+list of what it does do can be believed.&lt;/p&gt;
+&lt;h2 id="why-publish-the-design-before-the-implementation"&gt;Why publish the design before the implementation
+&lt;/h2&gt;&lt;p&gt;Because priority belongs to whoever fixes a thing in public, and because a design
+that has been attacked is worth more than a prototype that has only been demoed.&lt;/p&gt;
+&lt;p&gt;The next step is a proof of concept on a library that already exists — OpenFHE,
+SEAL or TFHE-rs — over a trace we actually have, with a calibration measured on
+real hardware so the latency column finally contains a number. If the numbers are
+bad, the paper says what happens then too: it gets published as a negative
+result, which is still a result, and still dated.&lt;/p&gt;
+&lt;h2 id="read-it"&gt;Read it
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Whitepaper (PDF/Markdown):&lt;/strong&gt; &lt;a class="link" href="https://laia.brisecom.org/whitepapers/encrypted-audit-aggregation/" target="_blank" rel="noopener"
+&gt;LAIA whitepaper 25&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DOI (concept, always latest):&lt;/strong&gt; &lt;a class="link" href="https://doi.org/10.5281/zenodo.24581624" target="_blank" rel="noopener"
+&gt;10.5281/zenodo.24581624&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;This version:&lt;/strong&gt; &lt;a class="link" href="https://doi.org/10.5281/zenodo.24582258" target="_blank" rel="noopener"
+&gt;10.5281/zenodo.24582258&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;If you can show the cost model is wrong, or that this protocol already exists
+somewhere and we missed it, we would rather know. That is not a figure of speech:
+a refutation is a better outcome than an unexamined claim.&lt;/p&gt;</description></item></channel></rss>

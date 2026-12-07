@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#1a365d" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg2)" />
+  <text x="200" y="130" fill="#f8fafc" font-size="36" font-family="Inter, Arial" font-weight="700" text-anchor="middle">USA vs EU</text>
+  <text x="200" y="175" fill="#e2e8f0" font-size="18" font-family="Inter, Arial" text-anchor="middle">AI 2026-2027</text>
+  <rect x="80" y="210" width="110" height="14" rx="4" fill="#38bdf8" opacity="0.85" />
+  <rect x="210" y="210" width="90" height="14" rx="4" fill="#fbbf24" opacity="0.85" />
+</svg>
