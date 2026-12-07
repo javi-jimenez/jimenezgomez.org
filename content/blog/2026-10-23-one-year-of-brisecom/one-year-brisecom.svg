@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="One year of Brisecom — 2025.10.22 to 2026.10.22">
+  <title>One year of Brisecom</title>
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="18%" r="95%">
+      <stop offset="0%" stop-color="#104370"/>
+      <stop offset="55%" stop-color="#0a2e52"/>
+      <stop offset="100%" stop-color="#06182c"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14aeb2" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#14aeb2" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#14aeb2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="big" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14aeb2" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#14aeb2" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#14aeb2" stop-opacity="0.18"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a8e1f8" stroke-width="1" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <!-- El cero, solo. Es el principio y el fin, el alfa y el omega; y en un
+       marcador «0-1» se leería como un resultado de fútbol, que no es esto. -->
+  <text x="856" y="476" font-family="IBM Plex Serif" font-size="430" font-weight="600"
+        fill="none" stroke="url(#big)" stroke-width="3.4" letter-spacing="-14">0</text>
+
+  <!-- eyebrow -->
+  <text x="80" y="104" font-family="IBM Plex Mono" font-size="14.5" letter-spacing="6.4"
+        fill="#14aeb2">BRISECOM S.L. — YEAR ONE</text>
+
+  <!-- headline -->
+  <text x="78" y="286" font-family="IBM Plex Serif" font-size="122" font-weight="600"
+        fill="#fafcfe" letter-spacing="-2.5">One year</text>
+  <text x="80" y="352" font-family="IBM Plex Serif" font-size="44" font-weight="400"
+        fill="#a8e1f8">of building in the open</text>
+
+  <!-- dates -->
+  <text x="80" y="422" font-family="IBM Plex Mono" font-size="15" letter-spacing="3.2"
+        fill="#5f7d97">2025.10.22 — 2026.10.22</text>
+
+  <!-- hairline -->
+  <rect x="80" y="466" width="1040" height="1.4" fill="url(#rule)"/>
+
+  <!-- statistics band -->
+  <g font-family="IBM Plex Mono" font-size="16.5" letter-spacing="1.6">
+    <text x="80"  y="522" fill="#fafcfe">13 <tspan fill="#5f7d97">WHITEPAPERS</tspan></text>
+    <text x="360" y="522" fill="#fafcfe">4 <tspan fill="#5f7d97">WEBSITES</tspan></text>
+    <text x="600" y="522" fill="#fafcfe">0 <tspan fill="#5f7d97">PAYROLL</tspan></text>
+    <text x="862" y="522" fill="#fafcfe">€1,124 <tspan fill="#5f7d97">FIXED COST / YEAR</tspan></text>
+  </g>
+
+  <!-- QED: the mark the brand already uses -->
+  <text x="1104" y="592" font-family="IBM Plex Serif" font-size="26" fill="#14aeb2">∎</text>
+  <text x="80" y="592" font-family="IBM Plex Mono" font-size="12.5" letter-spacing="4.6"
+        fill="#3f5a72">BRISECOM.ORG</text>
+</svg>

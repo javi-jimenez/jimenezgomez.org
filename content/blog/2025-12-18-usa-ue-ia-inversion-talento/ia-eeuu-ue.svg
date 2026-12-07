@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a365d" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg)" />
+  <text x="50%" y="260" fill="#e2e8f0" font-size="70" font-family="Inter, Arial" font-weight="700" text-anchor="middle">USA vs EU</text>
+  <text x="50%" y="340" fill="#cbd5e1" font-size="36" font-family="Inter, Arial" text-anchor="middle">Investment and talent for AI (2026-2027)</text>
+  <rect x="250" y="400" width="300" height="28" rx="6" fill="#38bdf8" opacity="0.8" />
+  <rect x="650" y="400" width="220" height="28" rx="6" fill="#fbbf24" opacity="0.8" />
+  <text x="400" y="425" fill="#0b1727" font-size="20" font-family="Inter, Arial" text-anchor="middle">USA: bonuses and salaries</text>
+  <text x="760" y="425" fill="#0b1727" font-size="20" font-family="Inter, Arial" text-anchor="middle">EU: €1B fund</text>
+  <circle cx="180" cy="140" r="50" fill="#38bdf8" opacity="0.35" />
+  <circle cx="1040" cy="480" r="70" fill="#fbbf24" opacity="0.25" />
+</svg>

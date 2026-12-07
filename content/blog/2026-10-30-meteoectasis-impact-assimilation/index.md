@@ -7,6 +7,7 @@ image: "meteoectasis-impact.png"
 thumb: "meteoectasis-thumb.png"
 categories:
   - "Research"
+  - "BRISECOM"
 tags:
   - "planetary science"
   - "impact physics"

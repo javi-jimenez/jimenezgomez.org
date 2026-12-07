@@ -1,0 +1,46 @@
+{{/*
+    Player del vídeo del aniversario, dentro del artículo archivado en el blog
+    personal.
+
+    El MP4 no se duplica en este repositorio: son 24 MB de binario que ya viven
+    en brisecom.org y que su `video.php` sirve con contador propio. Aquí se
+    reproduce desde allí (absoluto, sin token: no se cuenta desde este sitio).
+
+    Póster y subtítulos sí son locales: viajaron con el artículo.
+*/}}
+{{ $dir := "/blog/2026-10-23-one-year-of-brisecom" }}
+<div class="video-wrap" data-video="year-one">
+  <video
+    class="video-player"
+    controls
+    playsinline
+    preload="none"
+    poster="{{ $dir }}/one-year-brisecom.png"
+    src="https://brisecom.org/video.php?f=year-one"
+    aria-label="One year of Brisecom — 3 minutes 19 seconds, with subtitles in English and Spanish">
+    <track kind="subtitles" src="{{ $dir }}/brisecom-year-one.en.vtt"
+           srclang="en" label="English" default>
+    <track kind="subtitles" src="{{ $dir }}/brisecom-year-one.es.vtt"
+           srclang="es" label="Español">
+    <p>Your browser cannot play this video.
+       <a href="https://brisecom.org/video.php?f=year-one">Download it instead (24 MB, MP4).</a></p>
+  </video>
+</div>
+
+<style>
+  .video-wrap {
+    margin: 2rem 0;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #d9e6ef;
+    background: #0a2e52;
+    line-height: 0;
+  }
+  .video-player {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #0a2e52;
+  }
+</style>

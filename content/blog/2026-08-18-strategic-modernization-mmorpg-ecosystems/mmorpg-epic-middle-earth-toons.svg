@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">Epic toon-style fellowship in One Middle-earth</title>
+  <desc id="desc">A stylized fantasy scene with toon adventurers facing an epic fortress in a Middle-earth-inspired environment.</desc>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#166534"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="mount" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="980" fill="url(#sky)"/>
+
+  <g opacity="0.75">
+    <polygon points="0,560 260,300 460,560" fill="url(#mount)"/>
+    <polygon points="280,560 560,240 820,560" fill="#1e293b"/>
+    <polygon points="700,560 1020,210 1300,560" fill="#0f172a"/>
+    <polygon points="1080,560 1360,290 1600,560" fill="#1e293b"/>
+  </g>
+
+  <rect y="560" width="1600" height="420" fill="url(#land)"/>
+
+  <g>
+    <path d="M520 600 C640 520, 960 520, 1100 600 L1100 700 L520 700 Z" fill="#1f2937" stroke="#eab308" stroke-width="4"/>
+    <rect x="700" y="470" width="220" height="170" rx="14" fill="#111827" stroke="#fbbf24" stroke-width="4"/>
+    <polygon points="810,360 660,470 960,470" fill="#111827" stroke="#fbbf24" stroke-width="4"/>
+    <rect x="788" y="520" width="44" height="120" fill="#0b1020"/>
+    <circle cx="810" cy="455" r="12" fill="#fde68a" filter="url(#glow)"/>
+  </g>
+
+  <g stroke="#0b1020" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(420,690)">
+      <ellipse cx="0" cy="170" rx="58" ry="20" fill="#0b1020" opacity="0.35"/>
+      <circle cx="0" cy="48" r="34" fill="#fde68a"/>
+      <rect x="-28" y="84" width="56" height="90" rx="16" fill="#1d4ed8"/>
+      <path d="M-12 90 L-30 146"/>
+      <path d="M12 90 L30 146"/>
+      <path d="M-16 170 L-28 214"/>
+      <path d="M16 170 L28 214"/>
+      <rect x="38" y="88" width="12" height="110" rx="5" fill="#cbd5e1"/>
+      <polygon points="50,88 92,106 50,124" fill="#f59e0b"/>
+    </g>
+
+    <g transform="translate(630,680)">
+      <ellipse cx="0" cy="182" rx="62" ry="22" fill="#0b1020" opacity="0.35"/>
+      <circle cx="0" cy="54" r="34" fill="#f5d0a9"/>
+      <rect x="-32" y="90" width="64" height="92" rx="16" fill="#7c3aed"/>
+      <path d="M-15 98 L-34 154"/>
+      <path d="M15 98 L34 154"/>
+      <path d="M-16 182 L-26 224"/>
+      <path d="M16 182 L26 224"/>
+      <circle cx="58" cy="124" r="24" fill="#94a3b8"/>
+      <circle cx="58" cy="124" r="10" fill="#e2e8f0"/>
+    </g>
+
+    <g transform="translate(860,700)">
+      <ellipse cx="0" cy="168" rx="60" ry="20" fill="#0b1020" opacity="0.35"/>
+      <circle cx="0" cy="44" r="33" fill="#fde68a"/>
+      <rect x="-30" y="78" width="60" height="88" rx="16" fill="#b91c1c"/>
+      <path d="M-16 84 L-34 140"/>
+      <path d="M16 84 L34 140"/>
+      <path d="M-16 166 L-26 210"/>
+      <path d="M16 166 L26 210"/>
+      <rect x="-58" y="92" width="14" height="120" rx="5" fill="#fcd34d"/>
+      <circle cx="-50" cy="90" r="14" fill="#fbbf24"/>
+    </g>
+
+    <g transform="translate(1070,690)">
+      <ellipse cx="0" cy="170" rx="58" ry="20" fill="#0b1020" opacity="0.35"/>
+      <circle cx="0" cy="50" r="33" fill="#f5d0a9"/>
+      <rect x="-30" y="86" width="60" height="90" rx="16" fill="#059669"/>
+      <path d="M-18 92 L-38 150"/>
+      <path d="M18 92 L38 150"/>
+      <path d="M-16 176 L-28 218"/>
+      <path d="M16 176 L28 218"/>
+      <path d="M-62 102 Q-28 60 6 102" fill="none" stroke="#22d3ee" stroke-width="7"/>
+      <path d="M-62 102 Q-28 144 6 102" fill="none" stroke="#22d3ee" stroke-width="7"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="86" y="70" width="920" height="86" rx="14" fill="#0b1020" opacity="0.72"/>
+    <text x="122" y="126" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">One Middle-earth: Epic Gameplay Vision</text>
+  </g>
+</svg>

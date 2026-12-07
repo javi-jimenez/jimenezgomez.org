@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">Gameplay loop modernization roadmap</title>
+  <desc id="desc">A three-step loop showing modern LFG tools, AI follower dungeons, and tiered challenge scaling.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="820" fill="url(#bg)"/>
+
+  <text x="80" y="96" fill="#f9fafb" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">Gameplay Loop Modernization</text>
+  <text x="80" y="142" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="28">Retention design for low-friction cooperative and solo-compatible progression</text>
+
+  <g fill="none" stroke="#22d3ee" stroke-width="5">
+    <path d="M280 480c60-130 220-200 370-180"/>
+    <path d="M760 290c160 10 290 100 350 245"/>
+    <path d="M1080 560c-120 120-320 160-510 110"/>
+  </g>
+
+  <g>
+    <circle cx="250" cy="520" r="132" fill="#082f49" stroke="#38bdf8" stroke-width="4"/>
+    <text x="188" y="505" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Modern</text>
+    <text x="192" y="544" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">LFG LFD</text>
+    <text x="142" y="586" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="19">Faster matchmaking</text>
+  </g>
+
+  <g>
+    <circle cx="700" cy="260" r="124" fill="#052e2b" stroke="#2dd4bf" stroke-width="4"/>
+    <text x="645" y="247" fill="#ccfbf1" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">AI</text>
+    <text x="595" y="286" fill="#ccfbf1" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Followers</text>
+    <text x="582" y="324" fill="#99f6e4" font-family="Segoe UI, Arial, sans-serif" font-size="19">Narrative access anytime</text>
+  </g>
+
+  <g>
+    <circle cx="1100" cy="560" r="132" fill="#451a03" stroke="#fb923c" stroke-width="4"/>
+    <text x="1038" y="547" fill="#ffedd5" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Tiered</text>
+    <text x="1010" y="586" fill="#ffedd5" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Difficulty</text>
+    <text x="1024" y="624" fill="#fed7aa" font-family="Segoe UI, Arial, sans-serif" font-size="19">Legacy to endgame</text>
+  </g>
+</svg>

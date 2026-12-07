@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Two New Enterprise Architecture Advisory Services</title>
+  <desc id="desc">Illustration announcing a launch-tier monthly advisory service and a standalone single-report service.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1f3b"/>
+      <stop offset="55%" stop-color="#123f7a"/>
+      <stop offset="100%" stop-color="#1d6fd1"/>
+    </linearGradient>
+    <linearGradient id="cardA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#e9f2ff"/>
+    </linearGradient>
+    <linearGradient id="cardB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#edf6ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#061126" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <circle cx="150" cy="140" r="180" fill="#6fb0ff" opacity="0.18"/>
+  <circle cx="1430" cy="760" r="260" fill="#8fc6ff" opacity="0.15"/>
+  <circle cx="1380" cy="160" r="120" fill="#9dd0ff" opacity="0.12"/>
+
+  <text x="800" y="130" text-anchor="middle" fill="#eaf3ff" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" letter-spacing="2">BRISECOM</text>
+  <text x="800" y="180" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800">Two New Advisory Services</text>
+  <text x="800" y="225" text-anchor="middle" fill="#d7e9ff" font-family="Arial, Helvetica, sans-serif" font-size="28">Enterprise Architecture</text>
+
+  <g filter="url(#shadow)">
+    <rect x="190" y="295" rx="26" ry="26" width="560" height="430" fill="url(#cardA)"/>
+    <rect x="850" y="295" rx="26" ry="26" width="560" height="430" fill="url(#cardB)"/>
+  </g>
+
+  <g>
+    <rect x="235" y="345" width="74" height="74" rx="16" fill="#1d6fd1"/>
+    <path d="M258 381 L278 401 L320 359" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="335" y="372" fill="#123f7a" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800">Launch Tier</text>
+    <text x="335" y="408" fill="#214f8e" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Year 1 Monthly Advisory</text>
+
+    <text x="235" y="470" fill="#0f2f58" font-family="Arial, Helvetica, sans-serif" font-size="24">EUR 600 / month</text>
+    <text x="235" y="512" fill="#355c8f" font-family="Arial, Helvetica, sans-serif" font-size="22">Up to 2 major review tasks each month</text>
+    <text x="235" y="548" fill="#355c8f" font-family="Arial, Helvetica, sans-serif" font-size="22">Continuity for recurring architecture work</text>
+
+    <rect x="235" y="596" rx="10" ry="10" width="220" height="48" fill="#1d6fd1"/>
+    <text x="345" y="628" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Recommended</text>
+  </g>
+
+  <g>
+    <rect x="895" y="345" width="74" height="74" rx="16" fill="#2563eb"/>
+    <path d="M918 381 L938 401 L980 359" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="995" y="372" fill="#123f7a" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800">Single Report</text>
+    <text x="995" y="408" fill="#214f8e" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Standalone Technical Deliverable</text>
+
+    <text x="895" y="470" fill="#0f2f58" font-family="Arial, Helvetica, sans-serif" font-size="24">EUR 1,500 one-time</text>
+    <text x="895" y="512" fill="#355c8f" font-family="Arial, Helvetica, sans-serif" font-size="22">One bounded architecture assessment</text>
+    <text x="895" y="548" fill="#355c8f" font-family="Arial, Helvetica, sans-serif" font-size="22">Ideal for targeted interventions</text>
+
+    <rect x="895" y="596" rx="10" ry="10" width="248" height="48" fill="#2563eb"/>
+    <text x="1019" y="628" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">One-Off Engagement</text>
+  </g>
+
+  <text x="800" y="810" text-anchor="middle" fill="#d7e9ff" font-family="Arial, Helvetica, sans-serif" font-size="24">
+    Architecture decisions, risk framing, and technically defensible guidance.
+  </text>
+</svg>
